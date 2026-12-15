@@ -1,0 +1,6 @@
+# For user-level Gradle properties only. See PUBLISHING.md for CI configuration.
+# mavenCentralUsername=Central Portal token username
+# mavenCentralPassword=Central Portal token password
+# signing.keyId=PGP signing key ID
+# signing.password=PGP signing key passphrase
+# signing.secretKeyRingFile=/absolute/path/to/signing-keyring.gpg

@@ -1,0 +1,538 @@
+public abstract interface class io/github/ahmadrahahleh91/formx/AsyncGroupValidator {
+	public abstract fun validate (Lio/github/ahmadrahahleh91/formx/GroupValidationScope;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public abstract interface class io/github/ahmadrahahleh91/formx/AsyncValidator {
+	public abstract fun validate (Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public abstract interface annotation class io/github/ahmadrahahleh91/formx/ExperimentalFormXApi : java/lang/annotation/Annotation {
+}
+
+public final class io/github/ahmadrahahleh91/formx/FieldDefinition {
+	public final fun getInitialValue ()Ljava/lang/Object;
+	public final fun getKey ()Lio/github/ahmadrahahleh91/formx/FormKey;
+	public final fun getMetadata ()Lio/github/ahmadrahahleh91/formx/FieldMetadata;
+}
+
+public final class io/github/ahmadrahahleh91/formx/FieldDefinitionBuilder {
+	public final fun asyncValidators ([Lio/github/ahmadrahahleh91/formx/AsyncValidator;)V
+	public final fun metadata (Lio/github/ahmadrahahleh91/formx/FieldMetadata;)V
+	public final fun validateOn ([Lio/github/ahmadrahahleh91/formx/ValidationTrigger;)V
+	public final fun validators ([Lio/github/ahmadrahahleh91/formx/Validator;)V
+}
+
+public final class io/github/ahmadrahahleh91/formx/FieldMetadata {
+	public fun <init> ()V
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lio/github/ahmadrahahleh91/formx/FieldMetadata;
+	public static synthetic fun copy$default (Lio/github/ahmadrahahleh91/formx/FieldMetadata;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/formx/FieldMetadata;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getLabel ()Ljava/lang/String;
+	public final fun getPlaceholder ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/formx/FieldSnapshot {
+	public fun <init> (Ljava/lang/Object;ZZZ)V
+	public final fun component1 ()Ljava/lang/Object;
+	public final fun component2 ()Z
+	public final fun component3 ()Z
+	public final fun component4 ()Z
+	public final fun copy (Ljava/lang/Object;ZZZ)Lio/github/ahmadrahahleh91/formx/FieldSnapshot;
+	public static synthetic fun copy$default (Lio/github/ahmadrahahleh91/formx/FieldSnapshot;Ljava/lang/Object;ZZZILjava/lang/Object;)Lio/github/ahmadrahahleh91/formx/FieldSnapshot;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()Ljava/lang/Object;
+	public fun hashCode ()I
+	public final fun isDirty ()Z
+	public final fun isEnabled ()Z
+	public final fun isTouched ()Z
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class io/github/ahmadrahahleh91/formx/FieldState {
+	public abstract fun clearInputErrors ()V
+	public abstract fun clearServerErrors ()V
+	public abstract fun getInitialValue ()Ljava/lang/Object;
+	public abstract fun getMetadata ()Lio/github/ahmadrahahleh91/formx/FieldMetadata;
+	public abstract fun getValidation ()Lio/github/ahmadrahahleh91/formx/ValidationState;
+	public abstract fun getValue ()Ljava/lang/Object;
+	public abstract fun isDirty ()Z
+	public abstract fun isEnabled ()Z
+	public abstract fun isTouched ()Z
+	public abstract fun markDirty ()V
+	public abstract fun markTouched ()V
+	public abstract fun observe (Lkotlin/jvm/functions/Function0;)Lio/github/ahmadrahahleh91/formx/FormSubscription;
+	public abstract fun reset ()V
+	public abstract fun setEnabled (Z)V
+	public abstract fun setFocused (Z)V
+	public abstract fun setInputErrors ([Lio/github/ahmadrahahleh91/formx/ValidationError;)V
+	public abstract fun setServerErrors ([Lio/github/ahmadrahahleh91/formx/ValidationError;)V
+	public abstract fun update (Ljava/lang/Object;)V
+	public abstract fun validate ()V
+}
+
+public final class io/github/ahmadrahahleh91/formx/FormDefinition {
+}
+
+public final class io/github/ahmadrahahleh91/formx/FormDefinitionBuilder {
+	public fun <init> ()V
+	public final fun field (Lio/github/ahmadrahahleh91/formx/FormKey;Ljava/lang/Object;Lkotlin/jvm/functions/Function1;)V
+	public static synthetic fun field$default (Lio/github/ahmadrahahleh91/formx/FormDefinitionBuilder;Lio/github/ahmadrahahleh91/formx/FormKey;Ljava/lang/Object;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)V
+	public final fun group (Lio/github/ahmadrahahleh91/formx/GroupKey;Lkotlin/jvm/functions/Function1;)V
+	public final fun groupList (Lio/github/ahmadrahahleh91/formx/GroupListKey;ILkotlin/jvm/functions/Function1;)V
+	public static synthetic fun groupList$default (Lio/github/ahmadrahahleh91/formx/FormDefinitionBuilder;Lio/github/ahmadrahahleh91/formx/GroupListKey;ILkotlin/jvm/functions/Function1;ILjava/lang/Object;)V
+	public final fun list (Lio/github/ahmadrahahleh91/formx/ListKey;Ljava/util/List;Lkotlin/jvm/functions/Function1;)V
+	public static synthetic fun list$default (Lio/github/ahmadrahahleh91/formx/FormDefinitionBuilder;Lio/github/ahmadrahahleh91/formx/ListKey;Ljava/util/List;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)V
+}
+
+public abstract interface annotation class io/github/ahmadrahahleh91/formx/FormDefinitionDsl : java/lang/annotation/Annotation {
+}
+
+public final class io/github/ahmadrahahleh91/formx/FormDefinitionKt {
+	public static final fun formDefinition (Lkotlin/jvm/functions/Function1;)Lio/github/ahmadrahahleh91/formx/FormDefinition;
+}
+
+public final class io/github/ahmadrahahleh91/formx/FormFlowsKt {
+	public static final fun statusFlow (Lio/github/ahmadrahahleh91/formx/FormState;)Lkotlinx/coroutines/flow/Flow;
+	public static final fun validationFlow (Lio/github/ahmadrahahleh91/formx/FieldState;)Lkotlinx/coroutines/flow/Flow;
+	public static final fun valueFlow (Lio/github/ahmadrahahleh91/formx/FieldState;)Lkotlinx/coroutines/flow/Flow;
+}
+
+public final class io/github/ahmadrahahleh91/formx/FormGroupDefinitionBuilder {
+	public final fun asyncValidators ([Lio/github/ahmadrahahleh91/formx/AsyncGroupValidator;)V
+	public final fun field (Lio/github/ahmadrahahleh91/formx/FormKey;Ljava/lang/Object;Lkotlin/jvm/functions/Function1;)V
+	public static synthetic fun field$default (Lio/github/ahmadrahahleh91/formx/FormGroupDefinitionBuilder;Lio/github/ahmadrahahleh91/formx/FormKey;Ljava/lang/Object;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)V
+	public final fun group (Lio/github/ahmadrahahleh91/formx/GroupKey;Lkotlin/jvm/functions/Function1;)V
+	public final fun groupList (Lio/github/ahmadrahahleh91/formx/GroupListKey;ILkotlin/jvm/functions/Function1;)V
+	public static synthetic fun groupList$default (Lio/github/ahmadrahahleh91/formx/FormGroupDefinitionBuilder;Lio/github/ahmadrahahleh91/formx/GroupListKey;ILkotlin/jvm/functions/Function1;ILjava/lang/Object;)V
+	public final fun list (Lio/github/ahmadrahahleh91/formx/ListKey;Ljava/util/List;Lkotlin/jvm/functions/Function1;)V
+	public static synthetic fun list$default (Lio/github/ahmadrahahleh91/formx/FormGroupDefinitionBuilder;Lio/github/ahmadrahahleh91/formx/ListKey;Ljava/util/List;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)V
+	public final fun metadata (Lio/github/ahmadrahahleh91/formx/GroupMetadata;)V
+	public final fun validateOn ([Lio/github/ahmadrahahleh91/formx/ValidationTrigger;)V
+	public final fun validators ([Lio/github/ahmadrahahleh91/formx/GroupValidator;)V
+}
+
+public final class io/github/ahmadrahahleh91/formx/FormKey {
+	public final fun getId ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/formx/FormKeyKt {
+	public static final fun formKey (Ljava/lang/String;)Lio/github/ahmadrahahleh91/formx/FormKey;
+	public static final fun groupKey (Ljava/lang/String;)Lio/github/ahmadrahahleh91/formx/GroupKey;
+	public static final fun groupListKey (Ljava/lang/String;)Lio/github/ahmadrahahleh91/formx/GroupListKey;
+	public static final fun listKey (Ljava/lang/String;)Lio/github/ahmadrahahleh91/formx/ListKey;
+}
+
+public final class io/github/ahmadrahahleh91/formx/FormSnapshot {
+	public fun <init> (Ljava/util/Map;Ljava/util/Map;Ljava/util/Map;)V
+	public synthetic fun <init> (Ljava/util/Map;Ljava/util/Map;Ljava/util/Map;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/util/Map;
+	public final fun component2 ()Ljava/util/Map;
+	public final fun component3 ()Ljava/util/Map;
+	public final fun copy (Ljava/util/Map;Ljava/util/Map;Ljava/util/Map;)Lio/github/ahmadrahahleh91/formx/FormSnapshot;
+	public static synthetic fun copy$default (Lio/github/ahmadrahahleh91/formx/FormSnapshot;Ljava/util/Map;Ljava/util/Map;Ljava/util/Map;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/formx/FormSnapshot;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getFields ()Ljava/util/Map;
+	public final fun getGroupLists ()Ljava/util/Map;
+	public final fun getLists ()Ljava/util/Map;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/formx/FormState : java/lang/AutoCloseable {
+	public fun <init> (Lio/github/ahmadrahahleh91/formx/FormDefinition;Lkotlinx/coroutines/CoroutineScope;)V
+	public synthetic fun <init> (Lio/github/ahmadrahahleh91/formx/FormDefinition;Lkotlinx/coroutines/CoroutineScope;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun awaitValidation (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public final fun clearServerErrors ()V
+	public fun close ()V
+	public final fun get (Lio/github/ahmadrahahleh91/formx/FormKey;)Lio/github/ahmadrahahleh91/formx/FieldState;
+	public final fun get (Lio/github/ahmadrahahleh91/formx/GroupKey;)Lio/github/ahmadrahahleh91/formx/GroupState;
+	public final fun get (Lio/github/ahmadrahahleh91/formx/GroupListKey;)Lio/github/ahmadrahahleh91/formx/GroupListState;
+	public final fun get (Lio/github/ahmadrahahleh91/formx/ListKey;)Lio/github/ahmadrahahleh91/formx/ListState;
+	public final fun getDefinition ()Lio/github/ahmadrahahleh91/formx/FormDefinition;
+	public final fun getValidation ()Lio/github/ahmadrahahleh91/formx/ValidationState;
+	public final fun hydrate (Ljava/util/Map;Ljava/util/Map;)V
+	public static synthetic fun hydrate$default (Lio/github/ahmadrahahleh91/formx/FormState;Ljava/util/Map;Ljava/util/Map;ILjava/lang/Object;)V
+	public final fun isDirty ()Z
+	public final fun isPending ()Z
+	public final fun isValid ()Z
+	public final fun observe (Lkotlin/jvm/functions/Function0;)Lio/github/ahmadrahahleh91/formx/FormSubscription;
+	public final fun rawValues ()Ljava/util/Map;
+	public final fun reset ()V
+	public final fun restore (Lio/github/ahmadrahahleh91/formx/FormSnapshot;)V
+	public final fun setServerErrors ([Lio/github/ahmadrahahleh91/formx/ValidationError;)V
+	public final fun snapshot ()Lio/github/ahmadrahahleh91/formx/FormSnapshot;
+	public final fun validate ()Lio/github/ahmadrahahleh91/formx/FormValidationResult;
+	public final fun validateForSubmit ()Lio/github/ahmadrahahleh91/formx/FormValidationResult;
+	public final fun validateForSubmitAndAwait (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public final fun values ()Ljava/util/Map;
+}
+
+public final class io/github/ahmadrahahleh91/formx/FormStatus {
+	public fun <init> (ZZZ)V
+	public final fun component1 ()Z
+	public final fun component2 ()Z
+	public final fun component3 ()Z
+	public final fun copy (ZZZ)Lio/github/ahmadrahahleh91/formx/FormStatus;
+	public static synthetic fun copy$default (Lio/github/ahmadrahahleh91/formx/FormStatus;ZZZILjava/lang/Object;)Lio/github/ahmadrahahleh91/formx/FormStatus;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public final fun isDirty ()Z
+	public final fun isPending ()Z
+	public final fun isValid ()Z
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class io/github/ahmadrahahleh91/formx/FormSubscription {
+	public abstract fun close ()V
+}
+
+public final class io/github/ahmadrahahleh91/formx/FormValidationResult {
+	public fun <init> (Z)V
+	public final fun component1 ()Z
+	public final fun copy (Z)Lio/github/ahmadrahahleh91/formx/FormValidationResult;
+	public static synthetic fun copy$default (Lio/github/ahmadrahahleh91/formx/FormValidationResult;ZILjava/lang/Object;)Lio/github/ahmadrahahleh91/formx/FormValidationResult;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public final fun isValid ()Z
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/formx/GroupDefinition {
+	public final fun getKey ()Lio/github/ahmadrahahleh91/formx/GroupKey;
+	public final fun getMetadata ()Lio/github/ahmadrahahleh91/formx/GroupMetadata;
+}
+
+public final class io/github/ahmadrahahleh91/formx/GroupKey {
+	public final fun getId ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/formx/GroupListDefinition {
+	public final fun getInitialSize ()I
+	public final fun getKey ()Lio/github/ahmadrahahleh91/formx/GroupListKey;
+	public final fun getMetadata ()Lio/github/ahmadrahahleh91/formx/ListMetadata;
+}
+
+public final class io/github/ahmadrahahleh91/formx/GroupListDefinitionBuilder {
+	public final fun field (Lio/github/ahmadrahahleh91/formx/FormKey;Ljava/lang/Object;Lkotlin/jvm/functions/Function1;)V
+	public static synthetic fun field$default (Lio/github/ahmadrahahleh91/formx/GroupListDefinitionBuilder;Lio/github/ahmadrahahleh91/formx/FormKey;Ljava/lang/Object;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)V
+	public final fun group (Lio/github/ahmadrahahleh91/formx/GroupKey;Lkotlin/jvm/functions/Function1;)V
+	public final fun groupList (Lio/github/ahmadrahahleh91/formx/GroupListKey;ILkotlin/jvm/functions/Function1;)V
+	public static synthetic fun groupList$default (Lio/github/ahmadrahahleh91/formx/GroupListDefinitionBuilder;Lio/github/ahmadrahahleh91/formx/GroupListKey;ILkotlin/jvm/functions/Function1;ILjava/lang/Object;)V
+	public final fun list (Lio/github/ahmadrahahleh91/formx/ListKey;Ljava/util/List;Lkotlin/jvm/functions/Function1;)V
+	public static synthetic fun list$default (Lio/github/ahmadrahahleh91/formx/GroupListDefinitionBuilder;Lio/github/ahmadrahahleh91/formx/ListKey;Ljava/util/List;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)V
+	public final fun metadata (Lio/github/ahmadrahahleh91/formx/ListMetadata;)V
+}
+
+public abstract interface class io/github/ahmadrahahleh91/formx/GroupListItemGroupState {
+	public abstract fun clearServerErrors ()V
+	public abstract fun get (Lio/github/ahmadrahahleh91/formx/FormKey;)Lio/github/ahmadrahahleh91/formx/FieldState;
+	public abstract fun get (Lio/github/ahmadrahahleh91/formx/GroupKey;)Lio/github/ahmadrahahleh91/formx/GroupListItemGroupState;
+	public abstract fun get (Lio/github/ahmadrahahleh91/formx/GroupListKey;)Lio/github/ahmadrahahleh91/formx/GroupListState;
+	public abstract fun get (Lio/github/ahmadrahahleh91/formx/ListKey;)Lio/github/ahmadrahahleh91/formx/ListState;
+	public abstract fun getMetadata ()Lio/github/ahmadrahahleh91/formx/GroupMetadata;
+	public abstract fun getValidation ()Lio/github/ahmadrahahleh91/formx/ValidationState;
+	public abstract fun isDirty ()Z
+	public abstract fun isPending ()Z
+	public abstract fun isValid ()Z
+	public abstract fun observe (Lkotlin/jvm/functions/Function0;)Lio/github/ahmadrahahleh91/formx/FormSubscription;
+	public abstract fun setServerErrors ([Lio/github/ahmadrahahleh91/formx/ValidationError;)V
+	public abstract fun validate ()V
+}
+
+public final class io/github/ahmadrahahleh91/formx/GroupListItemId {
+	public static final synthetic fun box-impl (Ljava/lang/String;)Lio/github/ahmadrahahleh91/formx/GroupListItemId;
+	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
+	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public static fun hashCode-impl (Ljava/lang/String;)I
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/formx/GroupListItemSnapshot {
+	public synthetic fun <init> (Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Ljava/util/Map;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Ljava/util/Map;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-XMOeCV0 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/util/Map;
+	public final fun component3 ()Ljava/util/Map;
+	public final fun component4 ()Ljava/util/Map;
+	public final fun copy--AIwXwU (Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Ljava/util/Map;)Lio/github/ahmadrahahleh91/formx/GroupListItemSnapshot;
+	public static synthetic fun copy--AIwXwU$default (Lio/github/ahmadrahahleh91/formx/GroupListItemSnapshot;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Ljava/util/Map;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/formx/GroupListItemSnapshot;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getFields ()Ljava/util/Map;
+	public final fun getGroupLists ()Ljava/util/Map;
+	public final fun getId-XMOeCV0 ()Ljava/lang/String;
+	public final fun getLists ()Ljava/util/Map;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class io/github/ahmadrahahleh91/formx/GroupListItemState {
+	public abstract fun get (Lio/github/ahmadrahahleh91/formx/FormKey;)Lio/github/ahmadrahahleh91/formx/FieldState;
+	public abstract fun get (Lio/github/ahmadrahahleh91/formx/GroupKey;)Lio/github/ahmadrahahleh91/formx/GroupListItemGroupState;
+	public abstract fun get (Lio/github/ahmadrahahleh91/formx/GroupListKey;)Lio/github/ahmadrahahleh91/formx/GroupListState;
+	public abstract fun get (Lio/github/ahmadrahahleh91/formx/ListKey;)Lio/github/ahmadrahahleh91/formx/ListState;
+	public abstract fun getId-XMOeCV0 ()Ljava/lang/String;
+	public abstract fun isDirty ()Z
+	public abstract fun isPending ()Z
+	public abstract fun isValid ()Z
+}
+
+public final class io/github/ahmadrahahleh91/formx/GroupListKey {
+	public final fun getId ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/formx/GroupListSnapshot {
+	public fun <init> (Ljava/util/List;)V
+	public final fun component1 ()Ljava/util/List;
+	public final fun copy (Ljava/util/List;)Lio/github/ahmadrahahleh91/formx/GroupListSnapshot;
+	public static synthetic fun copy$default (Lio/github/ahmadrahahleh91/formx/GroupListSnapshot;Ljava/util/List;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/formx/GroupListSnapshot;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getItems ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class io/github/ahmadrahahleh91/formx/GroupListState {
+	public abstract fun add ()Lio/github/ahmadrahahleh91/formx/GroupListItemState;
+	public abstract fun getItems ()Ljava/util/List;
+	public abstract fun getMetadata ()Lio/github/ahmadrahahleh91/formx/ListMetadata;
+	public abstract fun isDirty ()Z
+	public abstract fun isPending ()Z
+	public abstract fun isValid ()Z
+	public abstract fun move (II)V
+	public abstract fun observe (Lkotlin/jvm/functions/Function0;)Lio/github/ahmadrahahleh91/formx/FormSubscription;
+	public abstract fun remove-Db6n3Q4 (Ljava/lang/String;)Z
+	public abstract fun reset ()V
+}
+
+public final class io/github/ahmadrahahleh91/formx/GroupMetadata {
+	public fun <init> ()V
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;)Lio/github/ahmadrahahleh91/formx/GroupMetadata;
+	public static synthetic fun copy$default (Lio/github/ahmadrahahleh91/formx/GroupMetadata;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/formx/GroupMetadata;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getTitle ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/formx/GroupState {
+	public final fun clearServerErrors ()V
+	public final fun get (Lio/github/ahmadrahahleh91/formx/FormKey;)Lio/github/ahmadrahahleh91/formx/FieldState;
+	public final fun get (Lio/github/ahmadrahahleh91/formx/GroupKey;)Lio/github/ahmadrahahleh91/formx/GroupState;
+	public final fun get (Lio/github/ahmadrahahleh91/formx/GroupListKey;)Lio/github/ahmadrahahleh91/formx/GroupListState;
+	public final fun get (Lio/github/ahmadrahahleh91/formx/ListKey;)Lio/github/ahmadrahahleh91/formx/ListState;
+	public final fun getMetadata ()Lio/github/ahmadrahahleh91/formx/GroupMetadata;
+	public final fun getValidation ()Lio/github/ahmadrahahleh91/formx/ValidationState;
+	public final fun isDirty ()Z
+	public final fun isPending ()Z
+	public final fun isValid ()Z
+	public final fun observe (Lkotlin/jvm/functions/Function0;)Lio/github/ahmadrahahleh91/formx/FormSubscription;
+	public final fun setServerErrors ([Lio/github/ahmadrahahleh91/formx/ValidationError;)V
+	public final fun validate ()V
+}
+
+public abstract interface class io/github/ahmadrahahleh91/formx/GroupValidationScope {
+	public abstract fun get (Lio/github/ahmadrahahleh91/formx/FormKey;)Lio/github/ahmadrahahleh91/formx/ValidationField;
+	public abstract fun get (Lio/github/ahmadrahahleh91/formx/GroupListKey;)Lio/github/ahmadrahahleh91/formx/ValidationGroupList;
+	public abstract fun get (Lio/github/ahmadrahahleh91/formx/ListKey;)Lio/github/ahmadrahahleh91/formx/ValidationList;
+}
+
+public abstract interface class io/github/ahmadrahahleh91/formx/GroupValidator {
+	public abstract fun validate (Lio/github/ahmadrahahleh91/formx/GroupValidationScope;)Lio/github/ahmadrahahleh91/formx/ValidationError;
+}
+
+public final class io/github/ahmadrahahleh91/formx/ListDefinition {
+	public final fun getInitialItems ()Ljava/util/List;
+	public final fun getKey ()Lio/github/ahmadrahahleh91/formx/ListKey;
+	public final fun getMetadata ()Lio/github/ahmadrahahleh91/formx/ListMetadata;
+}
+
+public final class io/github/ahmadrahahleh91/formx/ListDefinitionBuilder {
+	public final fun asyncValidators ([Lio/github/ahmadrahahleh91/formx/AsyncValidator;)V
+	public final fun listValidators ([Lio/github/ahmadrahahleh91/formx/ListValidator;)V
+	public final fun metadata (Lio/github/ahmadrahahleh91/formx/ListMetadata;)V
+	public final fun validateOn ([Lio/github/ahmadrahahleh91/formx/ValidationTrigger;)V
+	public final fun validators ([Lio/github/ahmadrahahleh91/formx/Validator;)V
+}
+
+public final class io/github/ahmadrahahleh91/formx/ListItemId {
+	public static final synthetic fun box-impl (Ljava/lang/String;)Lio/github/ahmadrahahleh91/formx/ListItemId;
+	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
+	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public static fun hashCode-impl (Ljava/lang/String;)I
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/formx/ListItemSnapshot {
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Object;ZZZLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-JiAeau0 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/Object;
+	public final fun component3 ()Z
+	public final fun component4 ()Z
+	public final fun component5 ()Z
+	public final fun copy-PuNe5j8 (Ljava/lang/String;Ljava/lang/Object;ZZZ)Lio/github/ahmadrahahleh91/formx/ListItemSnapshot;
+	public static synthetic fun copy-PuNe5j8$default (Lio/github/ahmadrahahleh91/formx/ListItemSnapshot;Ljava/lang/String;Ljava/lang/Object;ZZZILjava/lang/Object;)Lio/github/ahmadrahahleh91/formx/ListItemSnapshot;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getId-JiAeau0 ()Ljava/lang/String;
+	public final fun getValue ()Ljava/lang/Object;
+	public fun hashCode ()I
+	public final fun isDirty ()Z
+	public final fun isEnabled ()Z
+	public final fun isTouched ()Z
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class io/github/ahmadrahahleh91/formx/ListItemState : io/github/ahmadrahahleh91/formx/FieldState {
+	public abstract fun getId-JiAeau0 ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/formx/ListKey {
+	public final fun getId ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/formx/ListMetadata {
+	public fun <init> ()V
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;)Lio/github/ahmadrahahleh91/formx/ListMetadata;
+	public static synthetic fun copy$default (Lio/github/ahmadrahahleh91/formx/ListMetadata;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/formx/ListMetadata;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getLabel ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/formx/ListSnapshot {
+	public fun <init> (Ljava/util/List;Z)V
+	public synthetic fun <init> (Ljava/util/List;ZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/util/List;
+	public final fun component2 ()Z
+	public final fun copy (Ljava/util/List;Z)Lio/github/ahmadrahahleh91/formx/ListSnapshot;
+	public static synthetic fun copy$default (Lio/github/ahmadrahahleh91/formx/ListSnapshot;Ljava/util/List;ZILjava/lang/Object;)Lio/github/ahmadrahahleh91/formx/ListSnapshot;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getItems ()Ljava/util/List;
+	public fun hashCode ()I
+	public final fun isDirty ()Z
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class io/github/ahmadrahahleh91/formx/ListState {
+	public abstract fun add (Ljava/lang/Object;)Lio/github/ahmadrahahleh91/formx/ListItemState;
+	public abstract fun getItems ()Ljava/util/List;
+	public abstract fun getMetadata ()Lio/github/ahmadrahahleh91/formx/ListMetadata;
+	public abstract fun getValidation ()Lio/github/ahmadrahahleh91/formx/ValidationState;
+	public abstract fun isDirty ()Z
+	public abstract fun isPending ()Z
+	public abstract fun isValid ()Z
+	public abstract fun move (II)V
+	public abstract fun observe (Lkotlin/jvm/functions/Function0;)Lio/github/ahmadrahahleh91/formx/FormSubscription;
+	public abstract fun remove-Ghh8KTI (Ljava/lang/String;)Z
+	public abstract fun reset ()V
+}
+
+public abstract interface class io/github/ahmadrahahleh91/formx/ListValidator {
+	public abstract fun validate (Ljava/util/List;)Lio/github/ahmadrahahleh91/formx/ValidationError;
+}
+
+public final class io/github/ahmadrahahleh91/formx/ValidationError {
+	public fun <init> (Ljava/lang/String;Ljava/util/Map;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/util/Map;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/util/Map;
+	public final fun copy (Ljava/lang/String;Ljava/util/Map;)Lio/github/ahmadrahahleh91/formx/ValidationError;
+	public static synthetic fun copy$default (Lio/github/ahmadrahahleh91/formx/ValidationError;Ljava/lang/String;Ljava/util/Map;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/formx/ValidationError;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getArguments ()Ljava/util/Map;
+	public final fun getCode ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class io/github/ahmadrahahleh91/formx/ValidationField {
+	public abstract fun getValue ()Ljava/lang/Object;
+}
+
+public abstract interface class io/github/ahmadrahahleh91/formx/ValidationGroupList {
+	public abstract fun getSize ()I
+	public fun isEmpty ()Z
+}
+
+public final class io/github/ahmadrahahleh91/formx/ValidationGroupList$DefaultImpls {
+	public static fun isEmpty (Lio/github/ahmadrahahleh91/formx/ValidationGroupList;)Z
+}
+
+public final class io/github/ahmadrahahleh91/formx/ValidationKt {
+	public static final fun debounced (JLio/github/ahmadrahahleh91/formx/AsyncValidator;)Lio/github/ahmadrahahleh91/formx/AsyncValidator;
+	public static final fun email ()Lio/github/ahmadrahahleh91/formx/Validator;
+	public static final fun max (Ljava/lang/Comparable;)Lio/github/ahmadrahahleh91/formx/Validator;
+	public static final fun maxItems (I)Lio/github/ahmadrahahleh91/formx/ListValidator;
+	public static final fun maxLength (I)Lio/github/ahmadrahahleh91/formx/Validator;
+	public static final fun min (Ljava/lang/Comparable;)Lio/github/ahmadrahahleh91/formx/Validator;
+	public static final fun minItems (I)Lio/github/ahmadrahahleh91/formx/ListValidator;
+	public static final fun minLength (I)Lio/github/ahmadrahahleh91/formx/Validator;
+	public static final fun pattern (Lkotlin/text/Regex;)Lio/github/ahmadrahahleh91/formx/Validator;
+	public static final fun required ()Lio/github/ahmadrahahleh91/formx/Validator;
+	public static final fun uniqueBy (Lkotlin/jvm/functions/Function1;)Lio/github/ahmadrahahleh91/formx/ListValidator;
+}
+
+public abstract interface class io/github/ahmadrahahleh91/formx/ValidationList {
+	public abstract fun getItems ()Ljava/util/List;
+}
+
+public final class io/github/ahmadrahahleh91/formx/ValidationState {
+	public fun <init> ()V
+	public fun <init> (Ljava/util/Map;Z)V
+	public synthetic fun <init> (Ljava/util/Map;ZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/util/Map;
+	public final fun component2 ()Z
+	public final fun copy (Ljava/util/Map;Z)Lio/github/ahmadrahahleh91/formx/ValidationState;
+	public static synthetic fun copy$default (Lio/github/ahmadrahahleh91/formx/ValidationState;Ljava/util/Map;ZILjava/lang/Object;)Lio/github/ahmadrahahleh91/formx/ValidationState;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getErrors ()Ljava/util/Map;
+	public fun hashCode ()I
+	public final fun isPending ()Z
+	public final fun isValid ()Z
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/formx/ValidationTrigger : java/lang/Enum {
+	public static final field Blur Lio/github/ahmadrahahleh91/formx/ValidationTrigger;
+	public static final field Change Lio/github/ahmadrahahleh91/formx/ValidationTrigger;
+	public static final field Manual Lio/github/ahmadrahahleh91/formx/ValidationTrigger;
+	public static final field Submit Lio/github/ahmadrahahleh91/formx/ValidationTrigger;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/ahmadrahahleh91/formx/ValidationTrigger;
+	public static fun values ()[Lio/github/ahmadrahahleh91/formx/ValidationTrigger;
+}
+
+public abstract interface class io/github/ahmadrahahleh91/formx/Validator {
+	public abstract fun validate (Ljava/lang/Object;)Lio/github/ahmadrahahleh91/formx/ValidationError;
+}
+

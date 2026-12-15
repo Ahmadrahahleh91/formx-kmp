@@ -1,0 +1,1069 @@
+public final class io.github.ahmadrahahleh91.formx.material3.ComposableSingletons$FormAdvancedValueFieldsKt {
+  public static final io.github.ahmadrahahleh91.formx.material3.ComposableSingletons$FormAdvancedValueFieldsKt INSTANCE;
+    descriptor: Lio/github/ahmadrahahleh91/formx/material3/ComposableSingletons$FormAdvancedValueFieldsKt;
+  public io.github.ahmadrahahleh91.formx.material3.ComposableSingletons$FormAdvancedValueFieldsKt();
+    descriptor: ()V
+
+  public final kotlin.jvm.functions.Function2<androidx.compose.runtime.Composer, java.lang.Integer, kotlin.Unit> getLambda$-1141657363$formx_material3();
+    descriptor: ()Lkotlin/jvm/functions/Function2;
+
+  public final kotlin.jvm.functions.Function2<androidx.compose.runtime.Composer, java.lang.Integer, kotlin.Unit> getLambda$405104280$formx_material3();
+    descriptor: ()Lkotlin/jvm/functions/Function2;
+}
+public final class io.github.ahmadrahahleh91.formx.material3.ComposableSingletons$FormAttachmentsKt {
+  public static final io.github.ahmadrahahleh91.formx.material3.ComposableSingletons$FormAttachmentsKt INSTANCE;
+    descriptor: Lio/github/ahmadrahahleh91/formx/material3/ComposableSingletons$FormAttachmentsKt;
+  public io.github.ahmadrahahleh91.formx.material3.ComposableSingletons$FormAttachmentsKt();
+    descriptor: ()V
+
+  public final kotlin.jvm.functions.Function3<androidx.compose.foundation.layout.RowScope, androidx.compose.runtime.Composer, java.lang.Integer, kotlin.Unit> getLambda$1562246845$formx_material3();
+    descriptor: ()Lkotlin/jvm/functions/Function3;
+}
+public final class io.github.ahmadrahahleh91.formx.material3.ComposableSingletons$FormAutocompleteFieldKt {
+  public static final io.github.ahmadrahahleh91.formx.material3.ComposableSingletons$FormAutocompleteFieldKt INSTANCE;
+    descriptor: Lio/github/ahmadrahahleh91/formx/material3/ComposableSingletons$FormAutocompleteFieldKt;
+  public io.github.ahmadrahahleh91.formx.material3.ComposableSingletons$FormAutocompleteFieldKt();
+    descriptor: ()V
+
+  public final kotlin.jvm.functions.Function2<androidx.compose.runtime.Composer, java.lang.Integer, kotlin.Unit> getLambda$-2091013396$formx_material3();
+    descriptor: ()Lkotlin/jvm/functions/Function2;
+}
+public final class io.github.ahmadrahahleh91.formx.material3.ComposableSingletons$FormDateRangePickerFieldKt {
+  public static final io.github.ahmadrahahleh91.formx.material3.ComposableSingletons$FormDateRangePickerFieldKt INSTANCE;
+    descriptor: Lio/github/ahmadrahahleh91/formx/material3/ComposableSingletons$FormDateRangePickerFieldKt;
+  public io.github.ahmadrahahleh91.formx.material3.ComposableSingletons$FormDateRangePickerFieldKt();
+    descriptor: ()V
+
+  public final kotlin.jvm.functions.Function3<androidx.compose.foundation.layout.RowScope, androidx.compose.runtime.Composer, java.lang.Integer, kotlin.Unit> getLambda$-1736626125$formx_material3();
+    descriptor: ()Lkotlin/jvm/functions/Function3;
+
+  public final kotlin.jvm.functions.Function3<androidx.compose.foundation.layout.RowScope, androidx.compose.runtime.Composer, java.lang.Integer, kotlin.Unit> getLambda$1214936397$formx_material3();
+    descriptor: ()Lkotlin/jvm/functions/Function3;
+
+  public final kotlin.jvm.functions.Function3<androidx.compose.foundation.layout.RowScope, androidx.compose.runtime.Composer, java.lang.Integer, kotlin.Unit> getLambda$-458653489$formx_material3();
+    descriptor: ()Lkotlin/jvm/functions/Function3;
+}
+public final class io.github.ahmadrahahleh91.formx.material3.ComposableSingletons$FormLookupFieldKt {
+  public static final io.github.ahmadrahahleh91.formx.material3.ComposableSingletons$FormLookupFieldKt INSTANCE;
+    descriptor: Lio/github/ahmadrahahleh91/formx/material3/ComposableSingletons$FormLookupFieldKt;
+  public io.github.ahmadrahahleh91.formx.material3.ComposableSingletons$FormLookupFieldKt();
+    descriptor: ()V
+
+  public final kotlin.jvm.functions.Function2<androidx.compose.runtime.Composer, java.lang.Integer, kotlin.Unit> getLambda$130188260$formx_material3();
+    descriptor: ()Lkotlin/jvm/functions/Function2;
+}
+public final class io.github.ahmadrahahleh91.formx.material3.ComposableSingletons$FormNumberCounterKt {
+  public static final io.github.ahmadrahahleh91.formx.material3.ComposableSingletons$FormNumberCounterKt INSTANCE;
+    descriptor: Lio/github/ahmadrahahleh91/formx/material3/ComposableSingletons$FormNumberCounterKt;
+  public io.github.ahmadrahahleh91.formx.material3.ComposableSingletons$FormNumberCounterKt();
+    descriptor: ()V
+
+  public final kotlin.jvm.functions.Function2<androidx.compose.runtime.Composer, java.lang.Integer, kotlin.Unit> getLambda$-1887394968$formx_material3();
+    descriptor: ()Lkotlin/jvm/functions/Function2;
+
+  public final kotlin.jvm.functions.Function4<androidx.compose.animation.AnimatedContentScope, java.lang.Integer, androidx.compose.runtime.Composer, java.lang.Integer, kotlin.Unit> getLambda$1968322068$formx_material3();
+    descriptor: ()Lkotlin/jvm/functions/Function4;
+
+  public final kotlin.jvm.functions.Function2<androidx.compose.runtime.Composer, java.lang.Integer, kotlin.Unit> getLambda$1819596191$formx_material3();
+    descriptor: ()Lkotlin/jvm/functions/Function2;
+}
+public final class io.github.ahmadrahahleh91.formx.material3.ComposableSingletons$FormPickersKt {
+  public static final io.github.ahmadrahahleh91.formx.material3.ComposableSingletons$FormPickersKt INSTANCE;
+    descriptor: Lio/github/ahmadrahahleh91/formx/material3/ComposableSingletons$FormPickersKt;
+  public io.github.ahmadrahahleh91.formx.material3.ComposableSingletons$FormPickersKt();
+    descriptor: ()V
+
+  public final kotlin.jvm.functions.Function3<androidx.compose.foundation.layout.RowScope, androidx.compose.runtime.Composer, java.lang.Integer, kotlin.Unit> getLambda$708702454$formx_material3();
+    descriptor: ()Lkotlin/jvm/functions/Function3;
+
+  public final kotlin.jvm.functions.Function3<androidx.compose.foundation.layout.RowScope, androidx.compose.runtime.Composer, java.lang.Integer, kotlin.Unit> getLambda$1714170000$formx_material3();
+    descriptor: ()Lkotlin/jvm/functions/Function3;
+
+  public final kotlin.jvm.functions.Function3<androidx.compose.foundation.layout.RowScope, androidx.compose.runtime.Composer, java.lang.Integer, kotlin.Unit> getLambda$1050177682$formx_material3();
+    descriptor: ()Lkotlin/jvm/functions/Function3;
+
+  public final kotlin.jvm.functions.Function3<androidx.compose.foundation.layout.RowScope, androidx.compose.runtime.Composer, java.lang.Integer, kotlin.Unit> getLambda$-140315493$formx_material3();
+    descriptor: ()Lkotlin/jvm/functions/Function3;
+
+  public final kotlin.jvm.functions.Function3<androidx.compose.foundation.layout.RowScope, androidx.compose.runtime.Composer, java.lang.Integer, kotlin.Unit> getLambda$63564097$formx_material3();
+    descriptor: ()Lkotlin/jvm/functions/Function3;
+
+  public final kotlin.jvm.functions.Function3<androidx.compose.foundation.layout.RowScope, androidx.compose.runtime.Composer, java.lang.Integer, kotlin.Unit> getLambda$1687783935$formx_material3();
+    descriptor: ()Lkotlin/jvm/functions/Function3;
+}
+public final class io.github.ahmadrahahleh91.formx.material3.ComposableSingletons$FormSelectFieldsKt {
+  public static final io.github.ahmadrahahleh91.formx.material3.ComposableSingletons$FormSelectFieldsKt INSTANCE;
+    descriptor: Lio/github/ahmadrahahleh91/formx/material3/ComposableSingletons$FormSelectFieldsKt;
+  public io.github.ahmadrahahleh91.formx.material3.ComposableSingletons$FormSelectFieldsKt();
+    descriptor: ()V
+
+  public final kotlin.jvm.functions.Function2<androidx.compose.runtime.Composer, java.lang.Integer, kotlin.Unit> getLambda$-2142827264$formx_material3();
+    descriptor: ()Lkotlin/jvm/functions/Function2;
+
+  public final kotlin.jvm.functions.Function2<androidx.compose.runtime.Composer, java.lang.Integer, kotlin.Unit> getLambda$-1189189295$formx_material3();
+    descriptor: ()Lkotlin/jvm/functions/Function2;
+
+  public final kotlin.jvm.functions.Function2<androidx.compose.runtime.Composer, java.lang.Integer, kotlin.Unit> getLambda$1179725321$formx_material3();
+    descriptor: ()Lkotlin/jvm/functions/Function2;
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormAdvancedValueFieldsKt {
+  public static final void FormRatingField(io.github.ahmadrahahleh91.formx.compose.ComposeFieldState<java.lang.Integer>, androidx.compose.ui.Modifier, int, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/ComposeFieldState;Landroidx/compose/ui/Modifier;ILkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+
+  public static final void FormSliderField(io.github.ahmadrahahleh91.formx.compose.ComposeFieldState<java.lang.Float>, androidx.compose.ui.Modifier, kotlin.ranges.ClosedFloatingPointRange<java.lang.Float>, int, kotlin.jvm.functions.Function1<? super java.lang.Float, java.lang.String>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/ComposeFieldState;Landroidx/compose/ui/Modifier;Lkotlin/ranges/ClosedFloatingPointRange;ILkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+
+  public static final void colorValue(io.github.ahmadrahahleh91.formx.compose.FormValueSaversBuilder, io.github.ahmadrahahleh91.formx.FormKey<io.github.ahmadrahahleh91.formx.material3.FormColorValue>);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/FormValueSaversBuilder;Lio/github/ahmadrahahleh91/formx/FormKey;)V
+
+  public static final void FormColorPickerField(io.github.ahmadrahahleh91.formx.compose.ComposeFieldState<io.github.ahmadrahahleh91.formx.material3.FormColorValue>, java.util.List<io.github.ahmadrahahleh91.formx.material3.FormColorOption>, androidx.compose.ui.Modifier, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/ComposeFieldState;Ljava/util/List;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+
+  public static final void signature(io.github.ahmadrahahleh91.formx.compose.FormValueSaversBuilder, io.github.ahmadrahahleh91.formx.FormKey<io.github.ahmadrahahleh91.formx.material3.FormSignature>);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/FormValueSaversBuilder;Lio/github/ahmadrahahleh91/formx/FormKey;)V
+
+  public static final void FormSignatureField(io.github.ahmadrahahleh91.formx.compose.ComposeFieldState<io.github.ahmadrahahleh91.formx.material3.FormSignature>, androidx.compose.ui.Modifier, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, java.lang.String, java.lang.String, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/ComposeFieldState;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Ljava/lang/String;Ljava/lang/String;Landroidx/compose/runtime/Composer;II)V
+
+  public static final void location(io.github.ahmadrahahleh91.formx.compose.FormValueSaversBuilder, io.github.ahmadrahahleh91.formx.FormKey<io.github.ahmadrahahleh91.formx.material3.FormLocation>);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/FormValueSaversBuilder;Lio/github/ahmadrahahleh91/formx/FormKey;)V
+
+  public static final void FormLocationPickerField(io.github.ahmadrahahleh91.formx.compose.ComposeFieldState<io.github.ahmadrahahleh91.formx.material3.FormLocation>, java.util.List<io.github.ahmadrahahleh91.formx.material3.FormLocation>, androidx.compose.ui.Modifier, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/ComposeFieldState;Ljava/util/List;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+
+  public static final io.github.ahmadrahahleh91.formx.material3.FormSignaturePoint access$normalize-9KIMszo(long, float, float);
+    descriptor: (JFF)Lio/github/ahmadrahahleh91/formx/material3/FormSignaturePoint;
+}
+final class io.github.ahmadrahahleh91.formx.material3.FormAdvancedValueFieldsKt$FormSignatureField$1$2$2$1 implements androidx.compose.ui.input.pointer.PointerInputEventHandler {
+  public final java.lang.Object invoke(androidx.compose.ui.input.pointer.PointerInputScope, kotlin.coroutines.Continuation<? super kotlin.Unit>);
+    descriptor: (Landroidx/compose/ui/input/pointer/PointerInputScope;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+final class io.github.ahmadrahahleh91.formx.material3.FormAdvancedValueFieldsKt$FormSliderField$4$2$1 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function0<kotlin.Unit> {
+  public final void invoke();
+    descriptor: ()V
+
+  public java.lang.Object invoke();
+    descriptor: ()Ljava/lang/Object;
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormAttachment {
+  public static final int $stable;
+    descriptor: I
+  public io.github.ahmadrahahleh91.formx.material3.FormAttachment(java.lang.String, java.lang.String, java.lang.String, java.lang.Long);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Long;)V
+
+  public io.github.ahmadrahahleh91.formx.material3.FormAttachment(java.lang.String, java.lang.String, java.lang.String, java.lang.Long, int, kotlin.jvm.internal.DefaultConstructorMarker);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Long;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+  public final java.lang.String getUri();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.lang.String getDisplayName();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.lang.String getMimeType();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.lang.Long getSizeBytes();
+    descriptor: ()Ljava/lang/Long;
+
+  public final java.lang.String component1();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.lang.String component2();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.lang.String component3();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.lang.Long component4();
+    descriptor: ()Ljava/lang/Long;
+
+  public final io.github.ahmadrahahleh91.formx.material3.FormAttachment copy(java.lang.String, java.lang.String, java.lang.String, java.lang.Long);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Long;)Lio/github/ahmadrahahleh91/formx/material3/FormAttachment;
+
+  public static io.github.ahmadrahahleh91.formx.material3.FormAttachment copy$default(io.github.ahmadrahahleh91.formx.material3.FormAttachment, java.lang.String, java.lang.String, java.lang.String, java.lang.Long, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/material3/FormAttachment;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Long;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/formx/material3/FormAttachment;
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+
+  public int hashCode();
+    descriptor: ()I
+
+  public boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormAttachmentsKt {
+  public static final io.github.ahmadrahahleh91.formx.Validator<io.github.ahmadrahahleh91.formx.material3.FormAttachment> maximumAttachmentSize(long);
+    descriptor: (J)Lio/github/ahmadrahahleh91/formx/Validator;
+
+  public static final io.github.ahmadrahahleh91.formx.Validator<io.github.ahmadrahahleh91.formx.material3.FormAttachment> allowedAttachmentMimeTypes(java.lang.String...);
+    descriptor: ([Ljava/lang/String;)Lio/github/ahmadrahahleh91/formx/Validator;
+
+  public static final void attachments(io.github.ahmadrahahleh91.formx.compose.FormValueSaversBuilder, io.github.ahmadrahahleh91.formx.ListKey<io.github.ahmadrahahleh91.formx.material3.FormAttachment>);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/FormValueSaversBuilder;Lio/github/ahmadrahahleh91/formx/ListKey;)V
+
+  public static final void FormAttachmentPicker(io.github.ahmadrahahleh91.formx.compose.ComposeListState<io.github.ahmadrahahleh91.formx.material3.FormAttachment>, androidx.compose.ui.Modifier, java.lang.String, java.lang.String, int, java.lang.String[], java.lang.String, kotlin.jvm.functions.Function2<? super java.lang.Integer, ? super java.lang.Integer, kotlin.Unit>, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/ComposeListState;Landroidx/compose/ui/Modifier;Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormAutocompleteFieldKt {
+  public static final <T> void FormAutocompleteField(io.github.ahmadrahahleh91.formx.compose.ComposeFieldState<T>, java.lang.String, java.util.List<? extends T>, kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit>, kotlin.jvm.functions.Function1<? super T, java.lang.String>, boolean, androidx.compose.ui.Modifier, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/ComposeFieldState;Ljava/lang/String;Ljava/util/List;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;ZLandroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+
+  public static final void access$FormAutocompleteField$lambda$6(androidx.compose.runtime.MutableState, java.lang.String);
+    descriptor: (Landroidx/compose/runtime/MutableState;Ljava/lang/String;)V
+
+  public static final java.lang.String access$FormAutocompleteField$lambda$5(androidx.compose.runtime.MutableState);
+    descriptor: (Landroidx/compose/runtime/MutableState;)Ljava/lang/String;
+
+  public static final void access$FormAutocompleteField$lambda$2(androidx.compose.runtime.MutableState, boolean);
+    descriptor: (Landroidx/compose/runtime/MutableState;Z)V
+
+  public static final kotlin.jvm.functions.Function1 access$FormAutocompleteField$lambda$3(androidx.compose.runtime.State);
+    descriptor: (Landroidx/compose/runtime/State;)Lkotlin/jvm/functions/Function1;
+}
+final class io.github.ahmadrahahleh91.formx.material3.FormAutocompleteFieldKt$FormAutocompleteField$1$1 extends kotlin.coroutines.jvm.internal.SuspendLambda implements kotlin.jvm.functions.Function2<kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>, java.lang.Object> {
+  public final java.lang.Object invokeSuspend(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+
+  public final kotlin.coroutines.Continuation<kotlin.Unit> create(java.lang.Object, kotlin.coroutines.Continuation<?>);
+    descriptor: (Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+
+  public final java.lang.Object invoke(kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>);
+    descriptor: (Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+  public java.lang.Object invoke(java.lang.Object, java.lang.Object);
+    descriptor: (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+}
+final class io.github.ahmadrahahleh91.formx.material3.FormAutocompleteFieldKt$FormAutocompleteField$2$1 extends kotlin.coroutines.jvm.internal.SuspendLambda implements kotlin.jvm.functions.Function2<kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>, java.lang.Object> {
+  public final java.lang.Object invokeSuspend(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+
+  public final kotlin.coroutines.Continuation<kotlin.Unit> create(java.lang.Object, kotlin.coroutines.Continuation<?>);
+    descriptor: (Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+
+  public final java.lang.Object invoke(kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>);
+    descriptor: (Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+  public java.lang.Object invoke(java.lang.Object, java.lang.Object);
+    descriptor: (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+}
+final class io.github.ahmadrahahleh91.formx.material3.FormAutocompleteFieldKt$FormAutocompleteField$2$1$2<T> implements kotlinx.coroutines.flow.FlowCollector {
+  public final java.lang.Object emit(java.lang.String, kotlin.coroutines.Continuation<? super kotlin.Unit>);
+    descriptor: (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+  public java.lang.Object emit(java.lang.Object, kotlin.coroutines.Continuation);
+    descriptor: (Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormBooleanFieldsKt {
+  public static final void FormCheckbox(io.github.ahmadrahahleh91.formx.compose.ComposeFieldState<java.lang.Boolean>, androidx.compose.ui.Modifier, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/ComposeFieldState;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+
+  public static final void FormSwitch(io.github.ahmadrahahleh91.formx.compose.ComposeFieldState<java.lang.Boolean>, androidx.compose.ui.Modifier, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/ComposeFieldState;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+
+  public static final void FormErrorText(io.github.ahmadrahahleh91.formx.FieldState<?>, androidx.compose.ui.Modifier, kotlin.jvm.functions.Function3<? super java.lang.String, ? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/FieldState;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormColorOption {
+  public static final int $stable;
+    descriptor: I
+  public io.github.ahmadrahahleh91.formx.material3.FormColorOption(io.github.ahmadrahahleh91.formx.material3.FormColorValue, java.lang.String);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/material3/FormColorValue;Ljava/lang/String;)V
+
+  public final io.github.ahmadrahahleh91.formx.material3.FormColorValue getValue();
+    descriptor: ()Lio/github/ahmadrahahleh91/formx/material3/FormColorValue;
+
+  public final java.lang.String getLabel();
+    descriptor: ()Ljava/lang/String;
+
+  public final io.github.ahmadrahahleh91.formx.material3.FormColorValue component1();
+    descriptor: ()Lio/github/ahmadrahahleh91/formx/material3/FormColorValue;
+
+  public final java.lang.String component2();
+    descriptor: ()Ljava/lang/String;
+
+  public final io.github.ahmadrahahleh91.formx.material3.FormColorOption copy(io.github.ahmadrahahleh91.formx.material3.FormColorValue, java.lang.String);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/material3/FormColorValue;Ljava/lang/String;)Lio/github/ahmadrahahleh91/formx/material3/FormColorOption;
+
+  public static io.github.ahmadrahahleh91.formx.material3.FormColorOption copy$default(io.github.ahmadrahahleh91.formx.material3.FormColorOption, io.github.ahmadrahahleh91.formx.material3.FormColorValue, java.lang.String, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/material3/FormColorOption;Lio/github/ahmadrahahleh91/formx/material3/FormColorValue;Ljava/lang/String;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/formx/material3/FormColorOption;
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+
+  public int hashCode();
+    descriptor: ()I
+
+  public boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormColorValue {
+  public static final int $stable;
+    descriptor: I
+  public io.github.ahmadrahahleh91.formx.material3.FormColorValue(long);
+    descriptor: (J)V
+
+  public final long getArgb();
+    descriptor: ()J
+
+  public final long toComposeColor-0d7_KjU$formx_material3();
+    descriptor: ()J
+
+  public final long component1();
+    descriptor: ()J
+
+  public final io.github.ahmadrahahleh91.formx.material3.FormColorValue copy(long);
+    descriptor: (J)Lio/github/ahmadrahahleh91/formx/material3/FormColorValue;
+
+  public static io.github.ahmadrahahleh91.formx.material3.FormColorValue copy$default(io.github.ahmadrahahleh91.formx.material3.FormColorValue, long, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/material3/FormColorValue;JILjava/lang/Object;)Lio/github/ahmadrahahleh91/formx/material3/FormColorValue;
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+
+  public int hashCode();
+    descriptor: ()I
+
+  public boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormDateRange {
+  public static final int $stable;
+    descriptor: I
+  public io.github.ahmadrahahleh91.formx.material3.FormDateRange(long, long);
+    descriptor: (JJ)V
+
+  public final long getStartEpochMillis();
+    descriptor: ()J
+
+  public final long getEndEpochMillis();
+    descriptor: ()J
+
+  public final long component1();
+    descriptor: ()J
+
+  public final long component2();
+    descriptor: ()J
+
+  public final io.github.ahmadrahahleh91.formx.material3.FormDateRange copy(long, long);
+    descriptor: (JJ)Lio/github/ahmadrahahleh91/formx/material3/FormDateRange;
+
+  public static io.github.ahmadrahahleh91.formx.material3.FormDateRange copy$default(io.github.ahmadrahahleh91.formx.material3.FormDateRange, long, long, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/material3/FormDateRange;JJILjava/lang/Object;)Lio/github/ahmadrahahleh91/formx/material3/FormDateRange;
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+
+  public int hashCode();
+    descriptor: ()I
+
+  public boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormDateRangePickerFieldKt {
+  public static final void dateRange(io.github.ahmadrahahleh91.formx.compose.FormValueSaversBuilder, io.github.ahmadrahahleh91.formx.FormKey<io.github.ahmadrahahleh91.formx.material3.FormDateRange>);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/FormValueSaversBuilder;Lio/github/ahmadrahahleh91/formx/FormKey;)V
+
+  public static final java.lang.String formatFormDateRange(io.github.ahmadrahahleh91.formx.material3.FormDateRange, java.util.Locale);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/material3/FormDateRange;Ljava/util/Locale;)Ljava/lang/String;
+
+  public static java.lang.String formatFormDateRange$default(io.github.ahmadrahahleh91.formx.material3.FormDateRange, java.util.Locale, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/material3/FormDateRange;Ljava/util/Locale;ILjava/lang/Object;)Ljava/lang/String;
+
+  public static final void FormDateRangePickerField(io.github.ahmadrahahleh91.formx.compose.ComposeFieldState<io.github.ahmadrahahleh91.formx.material3.FormDateRange>, androidx.compose.ui.Modifier, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function1<? super io.github.ahmadrahahleh91.formx.material3.FormDateRange, java.lang.String>, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/ComposeFieldState;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V
+}
+final class io.github.ahmadrahahleh91.formx.material3.FormDateRangePickerFieldKt$FormDateRangePickerField$1$1 extends kotlin.jvm.internal.AdaptedFunctionReference implements kotlin.jvm.functions.Function1<io.github.ahmadrahahleh91.formx.material3.FormDateRange, java.lang.String> {
+  public static final io.github.ahmadrahahleh91.formx.material3.FormDateRangePickerFieldKt$FormDateRangePickerField$1$1 INSTANCE;
+    descriptor: Lio/github/ahmadrahahleh91/formx/material3/FormDateRangePickerFieldKt$FormDateRangePickerField$1$1;
+  public final java.lang.String invoke(io.github.ahmadrahahleh91.formx.material3.FormDateRange);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/material3/FormDateRange;)Ljava/lang/String;
+
+  public java.lang.Object invoke(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormErrorSummaryKt {
+  public static final void FormErrorSummary(io.github.ahmadrahahleh91.formx.compose.FormErrorScope, androidx.compose.ui.Modifier, java.lang.String, kotlin.jvm.functions.Function1<? super java.lang.String, java.lang.String>, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/FormErrorScope;Landroidx/compose/ui/Modifier;Ljava/lang/String;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormGroupsKt {
+  public static final <T> void FormRadioGroup(io.github.ahmadrahahleh91.formx.compose.ComposeFieldState<T>, java.util.List<io.github.ahmadrahahleh91.formx.material3.FormRadioOption<T>>, androidx.compose.ui.Modifier, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/ComposeFieldState;Ljava/util/List;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V
+
+  public static final void FormGroupCard(io.github.ahmadrahahleh91.formx.compose.FormGroupState, androidx.compose.ui.Modifier, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/FormGroupState;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormInputMask {
+  public static final int $stable;
+    descriptor: I
+  public io.github.ahmadrahahleh91.formx.material3.FormInputMask(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+
+  public final java.lang.String getPattern();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.lang.String normalize(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ljava/lang/String;
+
+  public final java.lang.String format(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ljava/lang/String;
+
+  public final java.lang.String component1();
+    descriptor: ()Ljava/lang/String;
+
+  public final io.github.ahmadrahahleh91.formx.material3.FormInputMask copy(java.lang.String);
+    descriptor: (Ljava/lang/String;)Lio/github/ahmadrahahleh91/formx/material3/FormInputMask;
+
+  public static io.github.ahmadrahahleh91.formx.material3.FormInputMask copy$default(io.github.ahmadrahahleh91.formx.material3.FormInputMask, java.lang.String, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/material3/FormInputMask;Ljava/lang/String;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/formx/material3/FormInputMask;
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+
+  public int hashCode();
+    descriptor: ()I
+
+  public boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormLocation {
+  public static final int $stable;
+    descriptor: I
+  public io.github.ahmadrahahleh91.formx.material3.FormLocation(java.lang.String, java.lang.String, double, double);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;DD)V
+
+  public final java.lang.String getId();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.lang.String getLabel();
+    descriptor: ()Ljava/lang/String;
+
+  public final double getLatitude();
+    descriptor: ()D
+
+  public final double getLongitude();
+    descriptor: ()D
+
+  public final java.lang.String component1();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.lang.String component2();
+    descriptor: ()Ljava/lang/String;
+
+  public final double component3();
+    descriptor: ()D
+
+  public final double component4();
+    descriptor: ()D
+
+  public final io.github.ahmadrahahleh91.formx.material3.FormLocation copy(java.lang.String, java.lang.String, double, double);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;DD)Lio/github/ahmadrahahleh91/formx/material3/FormLocation;
+
+  public static io.github.ahmadrahahleh91.formx.material3.FormLocation copy$default(io.github.ahmadrahahleh91.formx.material3.FormLocation, java.lang.String, java.lang.String, double, double, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/material3/FormLocation;Ljava/lang/String;Ljava/lang/String;DDILjava/lang/Object;)Lio/github/ahmadrahahleh91/formx/material3/FormLocation;
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+
+  public int hashCode();
+    descriptor: ()I
+
+  public boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormLookupFieldKt {
+  public static final <T> void FormLookupField(io.github.ahmadrahahleh91.formx.compose.ComposeFieldState<T>, java.util.List<? extends T>, kotlin.jvm.functions.Function1<? super T, java.lang.String>, androidx.compose.ui.Modifier, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/ComposeFieldState;Ljava/util/List;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormMaskedTextFieldKt {
+  public static final void FormMaskedTextField(io.github.ahmadrahahleh91.formx.compose.ComposeFieldState<java.lang.String>, io.github.ahmadrahahleh91.formx.material3.FormInputMask, androidx.compose.ui.Modifier, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/ComposeFieldState;Lio/github/ahmadrahahleh91/formx/material3/FormInputMask;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormMoney {
+  public static final int $stable;
+    descriptor: I
+  public io.github.ahmadrahahleh91.formx.material3.FormMoney(long, java.lang.String);
+    descriptor: (JLjava/lang/String;)V
+
+  public final long getAmountMinor();
+    descriptor: ()J
+
+  public final java.lang.String getCurrencyCode();
+    descriptor: ()Ljava/lang/String;
+
+  public final long component1();
+    descriptor: ()J
+
+  public final java.lang.String component2();
+    descriptor: ()Ljava/lang/String;
+
+  public final io.github.ahmadrahahleh91.formx.material3.FormMoney copy(long, java.lang.String);
+    descriptor: (JLjava/lang/String;)Lio/github/ahmadrahahleh91/formx/material3/FormMoney;
+
+  public static io.github.ahmadrahahleh91.formx.material3.FormMoney copy$default(io.github.ahmadrahahleh91.formx.material3.FormMoney, long, java.lang.String, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/material3/FormMoney;JLjava/lang/String;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/formx/material3/FormMoney;
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+
+  public int hashCode();
+    descriptor: ()I
+
+  public boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormMoneyFieldKt {
+  public static final void money(io.github.ahmadrahahleh91.formx.compose.FormValueSaversBuilder, io.github.ahmadrahahleh91.formx.FormKey<io.github.ahmadrahahleh91.formx.material3.FormMoney>);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/FormValueSaversBuilder;Lio/github/ahmadrahahleh91/formx/FormKey;)V
+
+  public static final java.lang.String formatFormMoney(io.github.ahmadrahahleh91.formx.material3.FormMoney, java.util.Locale);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/material3/FormMoney;Ljava/util/Locale;)Ljava/lang/String;
+
+  public static java.lang.String formatFormMoney$default(io.github.ahmadrahahleh91.formx.material3.FormMoney, java.util.Locale, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/material3/FormMoney;Ljava/util/Locale;ILjava/lang/Object;)Ljava/lang/String;
+
+  public static final void FormMoneyField(io.github.ahmadrahahleh91.formx.compose.ComposeFieldState<io.github.ahmadrahahleh91.formx.material3.FormMoney>, java.lang.String, androidx.compose.ui.Modifier, java.lang.Long, java.lang.Long, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/ComposeFieldState;Ljava/lang/String;Landroidx/compose/ui/Modifier;Ljava/lang/Long;Ljava/lang/Long;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+
+  public static final io.github.ahmadrahahleh91.formx.material3.FormMoney parseFormMoney(java.lang.String, java.lang.String);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;)Lio/github/ahmadrahahleh91/formx/material3/FormMoney;
+
+  public static final java.lang.String access$toEditableMoneyText(io.github.ahmadrahahleh91.formx.material3.FormMoney, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/material3/FormMoney;I)Ljava/lang/String;
+
+  public static final void access$FormMoneyField$lambda$3(androidx.compose.runtime.MutableState, io.github.ahmadrahahleh91.formx.ValidationError);
+    descriptor: (Landroidx/compose/runtime/MutableState;Lio/github/ahmadrahahleh91/formx/ValidationError;)V
+
+  public static final io.github.ahmadrahahleh91.formx.ValidationError access$FormMoneyField$lambda$2(androidx.compose.runtime.MutableState);
+    descriptor: (Landroidx/compose/runtime/MutableState;)Lio/github/ahmadrahahleh91/formx/ValidationError;
+}
+final class io.github.ahmadrahahleh91.formx.material3.FormMoneyFieldKt$FormMoneyField$2$1 extends kotlin.coroutines.jvm.internal.SuspendLambda implements kotlin.jvm.functions.Function2<kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>, java.lang.Object> {
+  public final java.lang.Object invokeSuspend(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+
+  public final kotlin.coroutines.Continuation<kotlin.Unit> create(java.lang.Object, kotlin.coroutines.Continuation<?>);
+    descriptor: (Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+
+  public final java.lang.Object invoke(kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>);
+    descriptor: (Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+  public java.lang.Object invoke(java.lang.Object, java.lang.Object);
+    descriptor: (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+}
+final class io.github.ahmadrahahleh91.formx.material3.FormMoneyFieldKt$FormMoneyField$3$1 extends kotlin.coroutines.jvm.internal.SuspendLambda implements kotlin.jvm.functions.Function2<kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>, java.lang.Object> {
+  public final java.lang.Object invokeSuspend(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+
+  public final kotlin.coroutines.Continuation<kotlin.Unit> create(java.lang.Object, kotlin.coroutines.Continuation<?>);
+    descriptor: (Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+
+  public final java.lang.Object invoke(kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>);
+    descriptor: (Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+  public java.lang.Object invoke(java.lang.Object, java.lang.Object);
+    descriptor: (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+}
+final class io.github.ahmadrahahleh91.formx.material3.FormMoneyFieldKt$FormMoneyField$3$1$2<T> implements kotlinx.coroutines.flow.FlowCollector {
+  public final java.lang.Object emit(java.lang.String, kotlin.coroutines.Continuation<? super kotlin.Unit>);
+    descriptor: (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+  public java.lang.Object emit(java.lang.Object, kotlin.coroutines.Continuation);
+    descriptor: (Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormNumberCounterKt {
+  public static final void FormNumberCounter(io.github.ahmadrahahleh91.formx.compose.ComposeFieldState<java.lang.Integer>, androidx.compose.ui.Modifier, int, int, int, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, java.lang.String, java.lang.String, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/ComposeFieldState;Landroidx/compose/ui/Modifier;IIILkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Ljava/lang/String;Ljava/lang/String;Landroidx/compose/runtime/Composer;II)V
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormNumberTextFieldKt {
+  public static final void FormNumberTextField(io.github.ahmadrahahleh91.formx.compose.ComposeFieldState<java.lang.Integer>, androidx.compose.ui.Modifier, java.lang.Integer, java.lang.Integer, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/ComposeFieldState;Landroidx/compose/ui/Modifier;Ljava/lang/Integer;Ljava/lang/Integer;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+
+  public static final void access$FormNumberTextField$lambda$3(androidx.compose.runtime.MutableState, io.github.ahmadrahahleh91.formx.ValidationError);
+    descriptor: (Landroidx/compose/runtime/MutableState;Lio/github/ahmadrahahleh91/formx/ValidationError;)V
+
+  public static final io.github.ahmadrahahleh91.formx.ValidationError access$FormNumberTextField$lambda$2(androidx.compose.runtime.MutableState);
+    descriptor: (Landroidx/compose/runtime/MutableState;)Lio/github/ahmadrahahleh91/formx/ValidationError;
+}
+final class io.github.ahmadrahahleh91.formx.material3.FormNumberTextFieldKt$FormNumberTextField$2$1 extends kotlin.coroutines.jvm.internal.SuspendLambda implements kotlin.jvm.functions.Function2<kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>, java.lang.Object> {
+  public final java.lang.Object invokeSuspend(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+
+  public final kotlin.coroutines.Continuation<kotlin.Unit> create(java.lang.Object, kotlin.coroutines.Continuation<?>);
+    descriptor: (Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+
+  public final java.lang.Object invoke(kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>);
+    descriptor: (Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+  public java.lang.Object invoke(java.lang.Object, java.lang.Object);
+    descriptor: (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+}
+final class io.github.ahmadrahahleh91.formx.material3.FormNumberTextFieldKt$FormNumberTextField$3$1 extends kotlin.coroutines.jvm.internal.SuspendLambda implements kotlin.jvm.functions.Function2<kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>, java.lang.Object> {
+  public final java.lang.Object invokeSuspend(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+
+  public final kotlin.coroutines.Continuation<kotlin.Unit> create(java.lang.Object, kotlin.coroutines.Continuation<?>);
+    descriptor: (Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+
+  public final java.lang.Object invoke(kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>);
+    descriptor: (Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+  public java.lang.Object invoke(java.lang.Object, java.lang.Object);
+    descriptor: (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+}
+final class io.github.ahmadrahahleh91.formx.material3.FormNumberTextFieldKt$FormNumberTextField$3$1$2<T> implements kotlinx.coroutines.flow.FlowCollector {
+  public final java.lang.Object emit(java.lang.String, kotlin.coroutines.Continuation<? super kotlin.Unit>);
+    descriptor: (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+  public java.lang.Object emit(java.lang.Object, kotlin.coroutines.Continuation);
+    descriptor: (Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormOtpFieldKt {
+  public static final void FormOtpField(io.github.ahmadrahahleh91.formx.compose.ComposeFieldState<java.lang.String>, androidx.compose.ui.Modifier, int, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/ComposeFieldState;Landroidx/compose/ui/Modifier;ILkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+}
+final class io.github.ahmadrahahleh91.formx.material3.FormOtpFieldKt$FormOtpField$2$1 extends kotlin.coroutines.jvm.internal.SuspendLambda implements kotlin.jvm.functions.Function2<kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>, java.lang.Object> {
+  public final java.lang.Object invokeSuspend(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+
+  public final kotlin.coroutines.Continuation<kotlin.Unit> create(java.lang.Object, kotlin.coroutines.Continuation<?>);
+    descriptor: (Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+
+  public final java.lang.Object invoke(kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>);
+    descriptor: (Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+  public java.lang.Object invoke(java.lang.Object, java.lang.Object);
+    descriptor: (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+}
+final class io.github.ahmadrahahleh91.formx.material3.FormOtpFieldKt$FormOtpField$3$1 extends kotlin.coroutines.jvm.internal.SuspendLambda implements kotlin.jvm.functions.Function2<kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>, java.lang.Object> {
+  public final java.lang.Object invokeSuspend(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+
+  public final kotlin.coroutines.Continuation<kotlin.Unit> create(java.lang.Object, kotlin.coroutines.Continuation<?>);
+    descriptor: (Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+
+  public final java.lang.Object invoke(kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>);
+    descriptor: (Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+  public java.lang.Object invoke(java.lang.Object, java.lang.Object);
+    descriptor: (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+}
+final class io.github.ahmadrahahleh91.formx.material3.FormOtpFieldKt$FormOtpField$3$1$2<T> implements kotlinx.coroutines.flow.FlowCollector {
+  public final java.lang.Object emit(java.lang.String, kotlin.coroutines.Continuation<? super kotlin.Unit>);
+    descriptor: (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+  public java.lang.Object emit(java.lang.Object, kotlin.coroutines.Continuation);
+    descriptor: (Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormPhoneCountry {
+  public static final int $stable;
+    descriptor: I
+  public io.github.ahmadrahahleh91.formx.material3.FormPhoneCountry(java.lang.String, java.lang.String, java.lang.String);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+  public final java.lang.String getIsoCode();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.lang.String getDialingCode();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.lang.String getLabel();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.lang.String component1();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.lang.String component2();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.lang.String component3();
+    descriptor: ()Ljava/lang/String;
+
+  public final io.github.ahmadrahahleh91.formx.material3.FormPhoneCountry copy(java.lang.String, java.lang.String, java.lang.String);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lio/github/ahmadrahahleh91/formx/material3/FormPhoneCountry;
+
+  public static io.github.ahmadrahahleh91.formx.material3.FormPhoneCountry copy$default(io.github.ahmadrahahleh91.formx.material3.FormPhoneCountry, java.lang.String, java.lang.String, java.lang.String, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/material3/FormPhoneCountry;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/formx/material3/FormPhoneCountry;
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+
+  public int hashCode();
+    descriptor: ()I
+
+  public boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormPhoneFieldKt {
+  public static final java.util.List<io.github.ahmadrahahleh91.formx.material3.FormPhoneCountry> getDefaultFormPhoneCountries();
+    descriptor: ()Ljava/util/List;
+
+  public static final void phoneNumber(io.github.ahmadrahahleh91.formx.compose.FormValueSaversBuilder, io.github.ahmadrahahleh91.formx.FormKey<io.github.ahmadrahahleh91.formx.material3.FormPhoneNumber>);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/FormValueSaversBuilder;Lio/github/ahmadrahahleh91/formx/FormKey;)V
+
+  public static final io.github.ahmadrahahleh91.formx.Validator<io.github.ahmadrahahleh91.formx.material3.FormPhoneNumber> phoneNumber(int);
+    descriptor: (I)Lio/github/ahmadrahahleh91/formx/Validator;
+
+  public static io.github.ahmadrahahleh91.formx.Validator phoneNumber$default(int, int, java.lang.Object);
+    descriptor: (IILjava/lang/Object;)Lio/github/ahmadrahahleh91/formx/Validator;
+
+  public static final void FormPhoneField(io.github.ahmadrahahleh91.formx.compose.ComposeFieldState<io.github.ahmadrahahleh91.formx.material3.FormPhoneNumber>, androidx.compose.ui.Modifier, java.util.List<io.github.ahmadrahahleh91.formx.material3.FormPhoneCountry>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/ComposeFieldState;Landroidx/compose/ui/Modifier;Ljava/util/List;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+
+  public static final void access$FormPhoneField$lambda$6(androidx.compose.runtime.MutableState, io.github.ahmadrahahleh91.formx.material3.FormPhoneCountry);
+    descriptor: (Landroidx/compose/runtime/MutableState;Lio/github/ahmadrahahleh91/formx/material3/FormPhoneCountry;)V
+
+  public static final io.github.ahmadrahahleh91.formx.material3.FormPhoneCountry access$FormPhoneField$lambda$5(androidx.compose.runtime.MutableState);
+    descriptor: (Landroidx/compose/runtime/MutableState;)Lio/github/ahmadrahahleh91/formx/material3/FormPhoneCountry;
+}
+final class io.github.ahmadrahahleh91.formx.material3.FormPhoneFieldKt$FormPhoneField$2$1 extends kotlin.coroutines.jvm.internal.SuspendLambda implements kotlin.jvm.functions.Function2<kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>, java.lang.Object> {
+  public final java.lang.Object invokeSuspend(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+
+  public final kotlin.coroutines.Continuation<kotlin.Unit> create(java.lang.Object, kotlin.coroutines.Continuation<?>);
+    descriptor: (Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+
+  public final java.lang.Object invoke(kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>);
+    descriptor: (Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+  public java.lang.Object invoke(java.lang.Object, java.lang.Object);
+    descriptor: (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+}
+final class io.github.ahmadrahahleh91.formx.material3.FormPhoneFieldKt$FormPhoneField$3$1 extends kotlin.coroutines.jvm.internal.SuspendLambda implements kotlin.jvm.functions.Function2<kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>, java.lang.Object> {
+  public final java.lang.Object invokeSuspend(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+
+  public final kotlin.coroutines.Continuation<kotlin.Unit> create(java.lang.Object, kotlin.coroutines.Continuation<?>);
+    descriptor: (Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+
+  public final java.lang.Object invoke(kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>);
+    descriptor: (Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+  public java.lang.Object invoke(java.lang.Object, java.lang.Object);
+    descriptor: (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+}
+final class io.github.ahmadrahahleh91.formx.material3.FormPhoneFieldKt$FormPhoneField$3$1$2<T> implements kotlinx.coroutines.flow.FlowCollector {
+  public final java.lang.Object emit(java.lang.String, kotlin.coroutines.Continuation<? super kotlin.Unit>);
+    descriptor: (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+  public java.lang.Object emit(java.lang.Object, kotlin.coroutines.Continuation);
+    descriptor: (Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormPhoneNumber {
+  public static final int $stable;
+    descriptor: I
+  public io.github.ahmadrahahleh91.formx.material3.FormPhoneNumber(java.lang.String, java.lang.String, java.lang.String);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+  public final java.lang.String getCountryIsoCode();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.lang.String getDialingCode();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.lang.String getNationalNumber();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.lang.String getInternationalNumber();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.lang.String component1();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.lang.String component2();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.lang.String component3();
+    descriptor: ()Ljava/lang/String;
+
+  public final io.github.ahmadrahahleh91.formx.material3.FormPhoneNumber copy(java.lang.String, java.lang.String, java.lang.String);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lio/github/ahmadrahahleh91/formx/material3/FormPhoneNumber;
+
+  public static io.github.ahmadrahahleh91.formx.material3.FormPhoneNumber copy$default(io.github.ahmadrahahleh91.formx.material3.FormPhoneNumber, java.lang.String, java.lang.String, java.lang.String, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/material3/FormPhoneNumber;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/formx/material3/FormPhoneNumber;
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+
+  public int hashCode();
+    descriptor: ()I
+
+  public boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormPickersKt {
+  public static final java.lang.String formatFormDate(long, java.util.Locale);
+    descriptor: (JLjava/util/Locale;)Ljava/lang/String;
+
+  public static java.lang.String formatFormDate$default(long, java.util.Locale, int, java.lang.Object);
+    descriptor: (JLjava/util/Locale;ILjava/lang/Object;)Ljava/lang/String;
+
+  public static final java.lang.String formatFormTime(int, java.util.Locale);
+    descriptor: (ILjava/util/Locale;)Ljava/lang/String;
+
+  public static java.lang.String formatFormTime$default(int, java.util.Locale, int, java.lang.Object);
+    descriptor: (ILjava/util/Locale;ILjava/lang/Object;)Ljava/lang/String;
+
+  public static final void FormDatePickerField(io.github.ahmadrahahleh91.formx.compose.ComposeFieldState<java.lang.Long>, androidx.compose.ui.Modifier, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function1<? super java.lang.Long, java.lang.String>, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/ComposeFieldState;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V
+
+  public static final void FormTimePickerField(io.github.ahmadrahahleh91.formx.compose.ComposeFieldState<java.lang.Integer>, androidx.compose.ui.Modifier, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function1<? super java.lang.Integer, java.lang.String>, boolean, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/ComposeFieldState;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function1;ZLandroidx/compose/runtime/Composer;II)V
+}
+final class io.github.ahmadrahahleh91.formx.material3.FormPickersKt$FormDatePickerField$1$1 extends kotlin.jvm.internal.AdaptedFunctionReference implements kotlin.jvm.functions.Function1<java.lang.Long, java.lang.String> {
+  public static final io.github.ahmadrahahleh91.formx.material3.FormPickersKt$FormDatePickerField$1$1 INSTANCE;
+    descriptor: Lio/github/ahmadrahahleh91/formx/material3/FormPickersKt$FormDatePickerField$1$1;
+  public final java.lang.String invoke(long);
+    descriptor: (J)Ljava/lang/String;
+
+  public java.lang.Object invoke(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+}
+final class io.github.ahmadrahahleh91.formx.material3.FormPickersKt$FormTimePickerField$1$1 extends kotlin.jvm.internal.AdaptedFunctionReference implements kotlin.jvm.functions.Function1<java.lang.Integer, java.lang.String> {
+  public static final io.github.ahmadrahahleh91.formx.material3.FormPickersKt$FormTimePickerField$1$1 INSTANCE;
+    descriptor: Lio/github/ahmadrahahleh91/formx/material3/FormPickersKt$FormTimePickerField$1$1;
+  public final java.lang.String invoke(int);
+    descriptor: (I)Ljava/lang/String;
+
+  public java.lang.Object invoke(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormRadioOption<T> {
+  public static final int $stable;
+    descriptor: I
+  public io.github.ahmadrahahleh91.formx.material3.FormRadioOption(T, java.lang.String);
+    descriptor: (Ljava/lang/Object;Ljava/lang/String;)V
+
+  public final T getValue();
+    descriptor: ()Ljava/lang/Object;
+
+  public final java.lang.String getLabel();
+    descriptor: ()Ljava/lang/String;
+
+  public final T component1();
+    descriptor: ()Ljava/lang/Object;
+
+  public final java.lang.String component2();
+    descriptor: ()Ljava/lang/String;
+
+  public final io.github.ahmadrahahleh91.formx.material3.FormRadioOption<T> copy(T, java.lang.String);
+    descriptor: (Ljava/lang/Object;Ljava/lang/String;)Lio/github/ahmadrahahleh91/formx/material3/FormRadioOption;
+
+  public static io.github.ahmadrahahleh91.formx.material3.FormRadioOption copy$default(io.github.ahmadrahahleh91.formx.material3.FormRadioOption, java.lang.Object, java.lang.String, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/material3/FormRadioOption;Ljava/lang/Object;Ljava/lang/String;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/formx/material3/FormRadioOption;
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+
+  public int hashCode();
+    descriptor: ()I
+
+  public boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormSelectFieldsKt {
+  public static final <T> void FormSelectField(io.github.ahmadrahahleh91.formx.compose.ComposeFieldState<T>, java.util.List<io.github.ahmadrahahleh91.formx.material3.FormSelectOption<T>>, androidx.compose.ui.Modifier, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/ComposeFieldState;Ljava/util/List;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+
+  public static final <T> void FormMultiSelectField(io.github.ahmadrahahleh91.formx.compose.ComposeListState<T>, java.util.List<io.github.ahmadrahahleh91.formx.material3.FormSelectOption<T>>, androidx.compose.ui.Modifier, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, java.lang.Integer, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/ComposeListState;Ljava/util/List;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Ljava/lang/Integer;Landroidx/compose/runtime/Composer;II)V
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormSelectOption<T> {
+  public static final int $stable;
+    descriptor: I
+  public io.github.ahmadrahahleh91.formx.material3.FormSelectOption(T, java.lang.String, boolean);
+    descriptor: (Ljava/lang/Object;Ljava/lang/String;Z)V
+
+  public io.github.ahmadrahahleh91.formx.material3.FormSelectOption(java.lang.Object, java.lang.String, boolean, int, kotlin.jvm.internal.DefaultConstructorMarker);
+    descriptor: (Ljava/lang/Object;Ljava/lang/String;ZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+  public final T getValue();
+    descriptor: ()Ljava/lang/Object;
+
+  public final java.lang.String getLabel();
+    descriptor: ()Ljava/lang/String;
+
+  public final boolean getEnabled();
+    descriptor: ()Z
+
+  public final T component1();
+    descriptor: ()Ljava/lang/Object;
+
+  public final java.lang.String component2();
+    descriptor: ()Ljava/lang/String;
+
+  public final boolean component3();
+    descriptor: ()Z
+
+  public final io.github.ahmadrahahleh91.formx.material3.FormSelectOption<T> copy(T, java.lang.String, boolean);
+    descriptor: (Ljava/lang/Object;Ljava/lang/String;Z)Lio/github/ahmadrahahleh91/formx/material3/FormSelectOption;
+
+  public static io.github.ahmadrahahleh91.formx.material3.FormSelectOption copy$default(io.github.ahmadrahahleh91.formx.material3.FormSelectOption, java.lang.Object, java.lang.String, boolean, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/material3/FormSelectOption;Ljava/lang/Object;Ljava/lang/String;ZILjava/lang/Object;)Lio/github/ahmadrahahleh91/formx/material3/FormSelectOption;
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+
+  public int hashCode();
+    descriptor: ()I
+
+  public boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormSignature {
+  public static final int $stable;
+    descriptor: I
+  public io.github.ahmadrahahleh91.formx.material3.FormSignature(java.util.List<io.github.ahmadrahahleh91.formx.material3.FormSignatureStroke>);
+    descriptor: (Ljava/util/List;)V
+
+  public final java.util.List<io.github.ahmadrahahleh91.formx.material3.FormSignatureStroke> getStrokes();
+    descriptor: ()Ljava/util/List;
+
+  public final java.util.List<io.github.ahmadrahahleh91.formx.material3.FormSignatureStroke> component1();
+    descriptor: ()Ljava/util/List;
+
+  public final io.github.ahmadrahahleh91.formx.material3.FormSignature copy(java.util.List<io.github.ahmadrahahleh91.formx.material3.FormSignatureStroke>);
+    descriptor: (Ljava/util/List;)Lio/github/ahmadrahahleh91/formx/material3/FormSignature;
+
+  public static io.github.ahmadrahahleh91.formx.material3.FormSignature copy$default(io.github.ahmadrahahleh91.formx.material3.FormSignature, java.util.List, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/material3/FormSignature;Ljava/util/List;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/formx/material3/FormSignature;
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+
+  public int hashCode();
+    descriptor: ()I
+
+  public boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormSignaturePoint {
+  public static final int $stable;
+    descriptor: I
+  public io.github.ahmadrahahleh91.formx.material3.FormSignaturePoint(float, float);
+    descriptor: (FF)V
+
+  public final float getX();
+    descriptor: ()F
+
+  public final float getY();
+    descriptor: ()F
+
+  public final float component1();
+    descriptor: ()F
+
+  public final float component2();
+    descriptor: ()F
+
+  public final io.github.ahmadrahahleh91.formx.material3.FormSignaturePoint copy(float, float);
+    descriptor: (FF)Lio/github/ahmadrahahleh91/formx/material3/FormSignaturePoint;
+
+  public static io.github.ahmadrahahleh91.formx.material3.FormSignaturePoint copy$default(io.github.ahmadrahahleh91.formx.material3.FormSignaturePoint, float, float, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/material3/FormSignaturePoint;FFILjava/lang/Object;)Lio/github/ahmadrahahleh91/formx/material3/FormSignaturePoint;
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+
+  public int hashCode();
+    descriptor: ()I
+
+  public boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormSignatureStroke {
+  public static final int $stable;
+    descriptor: I
+  public io.github.ahmadrahahleh91.formx.material3.FormSignatureStroke(java.util.List<io.github.ahmadrahahleh91.formx.material3.FormSignaturePoint>);
+    descriptor: (Ljava/util/List;)V
+
+  public final java.util.List<io.github.ahmadrahahleh91.formx.material3.FormSignaturePoint> getPoints();
+    descriptor: ()Ljava/util/List;
+
+  public final java.util.List<io.github.ahmadrahahleh91.formx.material3.FormSignaturePoint> component1();
+    descriptor: ()Ljava/util/List;
+
+  public final io.github.ahmadrahahleh91.formx.material3.FormSignatureStroke copy(java.util.List<io.github.ahmadrahahleh91.formx.material3.FormSignaturePoint>);
+    descriptor: (Ljava/util/List;)Lio/github/ahmadrahahleh91/formx/material3/FormSignatureStroke;
+
+  public static io.github.ahmadrahahleh91.formx.material3.FormSignatureStroke copy$default(io.github.ahmadrahahleh91.formx.material3.FormSignatureStroke, java.util.List, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/material3/FormSignatureStroke;Ljava/util/List;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/formx/material3/FormSignatureStroke;
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+
+  public int hashCode();
+    descriptor: ()I
+
+  public boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormTextFieldsKt {
+  public static final androidx.compose.foundation.text.input.TextFieldState rememberBoundTextFieldState(io.github.ahmadrahahleh91.formx.compose.ComposeFieldState<java.lang.String>, androidx.compose.runtime.Composer, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/ComposeFieldState;Landroidx/compose/runtime/Composer;I)Landroidx/compose/foundation/text/input/TextFieldState;
+
+  public static final androidx.compose.foundation.text.input.TextFieldState rememberReadOnlyTextFieldState(java.lang.String, androidx.compose.runtime.Composer, int);
+    descriptor: (Ljava/lang/String;Landroidx/compose/runtime/Composer;I)Landroidx/compose/foundation/text/input/TextFieldState;
+
+  public static final kotlin.jvm.functions.Function3<androidx.compose.material3.TextFieldLabelScope, androidx.compose.runtime.Composer, java.lang.Integer, kotlin.Unit> textFieldLabel(kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, java.lang.String);
+    descriptor: (Lkotlin/jvm/functions/Function2;Ljava/lang/String;)Lkotlin/jvm/functions/Function3;
+
+  public static final void FormOutlinedTextField(io.github.ahmadrahahleh91.formx.compose.ComposeFieldState<java.lang.String>, androidx.compose.ui.Modifier, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, androidx.compose.foundation.text.input.TextFieldLineLimits, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/ComposeFieldState;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/foundation/text/input/TextFieldLineLimits;Landroidx/compose/runtime/Composer;II)V
+
+  public static final void FormTextArea(io.github.ahmadrahahleh91.formx.compose.ComposeFieldState<java.lang.String>, androidx.compose.ui.Modifier, int, int, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/ComposeFieldState;Landroidx/compose/ui/Modifier;IILkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+
+  public static final void FormPasswordField(io.github.ahmadrahahleh91.formx.compose.ComposeFieldState<java.lang.String>, androidx.compose.ui.Modifier, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, boolean, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/compose/ComposeFieldState;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;ZLandroidx/compose/runtime/Composer;II)V
+}
+final class io.github.ahmadrahahleh91.formx.material3.FormTextFieldsKt$rememberBoundTextFieldState$1$1 extends kotlin.coroutines.jvm.internal.SuspendLambda implements kotlin.jvm.functions.Function2<kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>, java.lang.Object> {
+  public final java.lang.Object invokeSuspend(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+
+  public final kotlin.coroutines.Continuation<kotlin.Unit> create(java.lang.Object, kotlin.coroutines.Continuation<?>);
+    descriptor: (Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+
+  public final java.lang.Object invoke(kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>);
+    descriptor: (Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+  public java.lang.Object invoke(java.lang.Object, java.lang.Object);
+    descriptor: (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+}
+final class io.github.ahmadrahahleh91.formx.material3.FormTextFieldsKt$rememberBoundTextFieldState$2$1 extends kotlin.coroutines.jvm.internal.SuspendLambda implements kotlin.jvm.functions.Function2<kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>, java.lang.Object> {
+  public final java.lang.Object invokeSuspend(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+
+  public final kotlin.coroutines.Continuation<kotlin.Unit> create(java.lang.Object, kotlin.coroutines.Continuation<?>);
+    descriptor: (Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+
+  public final java.lang.Object invoke(kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>);
+    descriptor: (Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+  public java.lang.Object invoke(java.lang.Object, java.lang.Object);
+    descriptor: (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+}
+final class io.github.ahmadrahahleh91.formx.material3.FormTextFieldsKt$rememberBoundTextFieldState$2$1$2<T> implements kotlinx.coroutines.flow.FlowCollector {
+  public final java.lang.Object emit(java.lang.String, kotlin.coroutines.Continuation<? super kotlin.Unit>);
+    descriptor: (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+  public java.lang.Object emit(java.lang.Object, kotlin.coroutines.Continuation);
+    descriptor: (Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+final class io.github.ahmadrahahleh91.formx.material3.FormTextFieldsKt$rememberReadOnlyTextFieldState$1$1 extends kotlin.coroutines.jvm.internal.SuspendLambda implements kotlin.jvm.functions.Function2<kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>, java.lang.Object> {
+  public final java.lang.Object invokeSuspend(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+
+  public final kotlin.coroutines.Continuation<kotlin.Unit> create(java.lang.Object, kotlin.coroutines.Continuation<?>);
+    descriptor: (Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+
+  public final java.lang.Object invoke(kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>);
+    descriptor: (Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+  public java.lang.Object invoke(java.lang.Object, java.lang.Object);
+    descriptor: (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+}
+public final class io.github.ahmadrahahleh91.formx.material3.FormUnsavedChangesDialogKt {
+  public static final void FormUnsavedChangesDialog(io.github.ahmadrahahleh91.formx.FormState, kotlin.jvm.functions.Function0<kotlin.Unit>, kotlin.jvm.functions.Function0<kotlin.Unit>, java.lang.String, java.lang.String, java.lang.String, java.lang.String, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Lio/github/ahmadrahahleh91/formx/FormState;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Landroidx/compose/runtime/Composer;II)V
+}
+

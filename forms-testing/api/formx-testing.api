@@ -1,0 +1,40 @@
+public final class io/github/ahmadrahahleh91/formx/testing/FormAssertionsKt {
+	public static final fun assertDisabled (Lio/github/ahmadrahahleh91/formx/FieldState;)V
+	public static final fun assertFormInvalid (Lio/github/ahmadrahahleh91/formx/FormState;)V
+	public static final fun assertFormPending (Lio/github/ahmadrahahleh91/formx/FormState;)V
+	public static final fun assertFormValid (Lio/github/ahmadrahahleh91/formx/FormState;)V
+	public static final fun assertHasError (Lio/github/ahmadrahahleh91/formx/FieldState;Ljava/lang/String;)V
+	public static final fun assertHasError (Lio/github/ahmadrahahleh91/formx/GroupState;Ljava/lang/String;)V
+	public static final fun assertSize (Lio/github/ahmadrahahleh91/formx/GroupListState;I)V
+	public static final fun assertValue (Lio/github/ahmadrahahleh91/formx/FieldState;Ljava/lang/Object;)V
+	public static final fun assertValues (Lio/github/ahmadrahahleh91/formx/ListState;Ljava/util/List;)V
+}
+
+public final class io/github/ahmadrahahleh91/formx/testing/TestAsyncGroupValidator : io/github/ahmadrahahleh91/formx/AsyncGroupValidator {
+	public fun <init> ()V
+	public final fun completeNext (Lio/github/ahmadrahahleh91/formx/ValidationError;)V
+	public static synthetic fun completeNext$default (Lio/github/ahmadrahahleh91/formx/testing/TestAsyncGroupValidator;Lio/github/ahmadrahahleh91/formx/ValidationError;ILjava/lang/Object;)V
+	public final fun getRequests ()Ljava/util/List;
+	public fun validate (Lio/github/ahmadrahahleh91/formx/GroupValidationScope;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public final class io/github/ahmadrahahleh91/formx/testing/TestAsyncGroupValidator$Request {
+	public final fun complete (Lio/github/ahmadrahahleh91/formx/ValidationError;)V
+	public static synthetic fun complete$default (Lio/github/ahmadrahahleh91/formx/testing/TestAsyncGroupValidator$Request;Lio/github/ahmadrahahleh91/formx/ValidationError;ILjava/lang/Object;)V
+	public final fun getValues ()Lio/github/ahmadrahahleh91/formx/GroupValidationScope;
+}
+
+public final class io/github/ahmadrahahleh91/formx/testing/TestAsyncValidator : io/github/ahmadrahahleh91/formx/AsyncValidator {
+	public fun <init> ()V
+	public final fun completeNext (Lio/github/ahmadrahahleh91/formx/ValidationError;)V
+	public static synthetic fun completeNext$default (Lio/github/ahmadrahahleh91/formx/testing/TestAsyncValidator;Lio/github/ahmadrahahleh91/formx/ValidationError;ILjava/lang/Object;)V
+	public final fun getRequests ()Ljava/util/List;
+	public fun validate (Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public final class io/github/ahmadrahahleh91/formx/testing/TestAsyncValidator$Request {
+	public final fun complete (Lio/github/ahmadrahahleh91/formx/ValidationError;)V
+	public static synthetic fun complete$default (Lio/github/ahmadrahahleh91/formx/testing/TestAsyncValidator$Request;Lio/github/ahmadrahahleh91/formx/ValidationError;ILjava/lang/Object;)V
+	public final fun getValue ()Ljava/lang/Object;
+}
+

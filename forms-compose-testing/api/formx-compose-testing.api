@@ -1,0 +1,14 @@
+public final class io.github.ahmadrahahleh91.formx.composetesting.FormSemanticsKt {
+  public static final androidx.compose.ui.test.SemanticsNodeInteraction assertFormTextValue(androidx.compose.ui.test.SemanticsNodeInteraction, java.lang.String);
+    descriptor: (Landroidx/compose/ui/test/SemanticsNodeInteraction;Ljava/lang/String;)Landroidx/compose/ui/test/SemanticsNodeInteraction;
+
+  public static final androidx.compose.ui.test.SemanticsNodeInteraction assertFormEnabled(androidx.compose.ui.test.SemanticsNodeInteraction);
+    descriptor: (Landroidx/compose/ui/test/SemanticsNodeInteraction;)Landroidx/compose/ui/test/SemanticsNodeInteraction;
+
+  public static final androidx.compose.ui.test.SemanticsNodeInteraction onFormError(androidx.compose.ui.test.junit4.ComposeContentTestRule, java.lang.String);
+    descriptor: (Landroidx/compose/ui/test/junit4/ComposeContentTestRule;Ljava/lang/String;)Landroidx/compose/ui/test/SemanticsNodeInteraction;
+
+  public static final androidx.compose.ui.test.SemanticsNodeInteraction assertFormError(androidx.compose.ui.test.SemanticsNodeInteraction, java.lang.String);
+    descriptor: (Landroidx/compose/ui/test/SemanticsNodeInteraction;Ljava/lang/String;)Landroidx/compose/ui/test/SemanticsNodeInteraction;
+}
+
