@@ -7,14 +7,14 @@
 **Type-safe forms for Android, iOS, and Compose Desktop.**
 
 <p>
-  <a href="https://central.sonatype.com/artifact/io.github.ahmadrahahleh91/formx-material3/0.2.0"><img alt="Maven Central, FormX version 0.2.0" src="https://img.shields.io/badge/Maven%20Central-0.2.0-087765?style=for-the-badge&amp;labelColor=27303F&amp;logo=apachemaven&amp;logoColor=white"></a>
+  <a href="https://central.sonatype.com/artifact/io.github.ahmadrahahleh91/formx-material3/0.2.1"><img alt="Maven Central, FormX version 0.2.1" src="https://img.shields.io/badge/Maven%20Central-0.2.1-087765?style=for-the-badge&amp;labelColor=27303F&amp;logo=apachemaven&amp;logoColor=white"></a>
   <img alt="Kotlin 2.4.10" src="https://img.shields.io/badge/Kotlin-2.4.10-087765?style=for-the-badge&amp;labelColor=27303F&amp;logo=kotlin&amp;logoColor=white">
   <img alt="Compose Multiplatform 1.10.3" src="https://img.shields.io/badge/Compose-1.10.3-087765?style=for-the-badge&amp;labelColor=27303F&amp;logo=jetpackcompose&amp;logoColor=white">
   <img alt="Targets: Android, iOS, and JVM" src="https://img.shields.io/badge/Targets-Android%20%2F%20iOS%20%2F%20JVM-475569?style=for-the-badge&amp;labelColor=27303F">
 </p>
 
 <p>
-  <a href="https://central.sonatype.com/artifact/io.github.ahmadrahahleh91/formx-core/0.2.0"><img alt="Headless core with typed state" src="https://img.shields.io/badge/Core-Typed%20state-475569?style=flat-square&amp;labelColor=27303F"></a>
+  <a href="https://central.sonatype.com/artifact/io.github.ahmadrahahleh91/formx-core/0.2.1"><img alt="Headless core with typed state" src="https://img.shields.io/badge/Core-Typed%20state-475569?style=flat-square&amp;labelColor=27303F"></a>
   <a href="#recipes"><img alt="Synchronous and asynchronous validation" src="https://img.shields.io/badge/Validation-Sync%20%2B%20async-475569?style=flat-square&amp;labelColor=27303F"></a>
   <a href="#build-your-first-form"><img alt="Material 3 form controls" src="https://img.shields.io/badge/Controls-Material%203-475569?style=flat-square&amp;labelColor=27303F"></a>
   <a href="LICENSE"><img alt="Apache 2.0 license" src="https://img.shields.io/badge/License-Apache%202.0-475569?style=flat-square&amp;labelColor=27303F"></a>
@@ -68,7 +68,7 @@ For a Compose Multiplatform app, add the dependencies to **`commonMain` in your 
 kotlin {
     sourceSets {
         commonMain.dependencies {
-            implementation("io.github.ahmadrahahleh91:formx-material3:0.2.0")
+            implementation("io.github.ahmadrahahleh91:formx-material3:0.2.1")
             implementation("org.jetbrains.compose.material3:material3:1.10.0-alpha05")
         }
     }
@@ -85,13 +85,13 @@ If your project uses custom Compose controls or needs state without UI, replace 
 
 | Maven Central artifact | What it gives you | Where to add it |
 | --- | --- | --- |
-| [`formx-material3`](https://central.sonatype.com/artifact/io.github.ahmadrahahleh91/formx-material3/0.2.0) | Ready-to-use fields, pickers, and localized validation messages | `commonMain` |
-| [`formx-compose`](https://central.sonatype.com/artifact/io.github.ahmadrahahleh91/formx-compose/0.2.0) | Observable state, saveable forms, and bindings for custom Compose controls | `commonMain` |
-| [`formx-core`](https://central.sonatype.com/artifact/io.github.ahmadrahahleh91/formx-core/0.2.0) | Form definitions, typed state, and validators for apps and shared domain logic | `commonMain` |
-| [`formx-testing`](https://central.sonatype.com/artifact/io.github.ahmadrahahleh91/formx-testing/0.2.0) | Form assertions and deterministic async validation fakes | `commonTest` |
-| [`formx-compose-testing`](https://central.sonatype.com/artifact/io.github.ahmadrahahleh91/formx-compose-testing/0.2.0) | Android Compose UI test assertions for values, enabled state, and errors | Android instrumentation tests |
+| [`formx-material3`](https://central.sonatype.com/artifact/io.github.ahmadrahahleh91/formx-material3/0.2.1) | Ready-to-use fields, pickers, and localized validation messages | `commonMain` |
+| [`formx-compose`](https://central.sonatype.com/artifact/io.github.ahmadrahahleh91/formx-compose/0.2.1) | Observable state, saveable forms, and bindings for custom Compose controls | `commonMain` |
+| [`formx-core`](https://central.sonatype.com/artifact/io.github.ahmadrahahleh91/formx-core/0.2.1) | Form definitions, typed state, and validators for apps and shared domain logic | `commonMain` |
+| [`formx-testing`](https://central.sonatype.com/artifact/io.github.ahmadrahahleh91/formx-testing/0.2.1) | Form assertions and deterministic async validation fakes | `commonTest` |
+| [`formx-compose-testing`](https://central.sonatype.com/artifact/io.github.ahmadrahahleh91/formx-compose-testing/0.2.1) | Android Compose UI test assertions for values, enabled state, and errors | Android instrumentation tests |
 
-The shared modules publish Android API 23+, iOS device and Apple Silicon simulator variants, and JVM variants. Use the artifact names above in shared code. Gradle selects the appropriate platform variant. For a conventional Android app, add the last module with `androidTestImplementation("io.github.ahmadrahahleh91:formx-compose-testing:0.2.0")`.
+The shared modules publish Android API 23+, iOS device and Apple Silicon simulator variants, and JVM variants. Use the artifact names above in shared code. Gradle selects the appropriate platform variant. For a conventional Android app, add the last module with `androidTestImplementation("io.github.ahmadrahahleh91:formx-compose-testing:0.2.1")`.
 
 <a name="build-your-first-form"></a>
 
@@ -295,7 +295,7 @@ Add the test dependencies inside the same `kotlin.sourceSets` block in your shar
 ```kotlin
 commonTest.dependencies {
     implementation(kotlin("test"))
-    implementation("io.github.ahmadrahahleh91:formx-testing:0.2.0")
+    implementation("io.github.ahmadrahahleh91:formx-testing:0.2.1")
 }
 ```
 

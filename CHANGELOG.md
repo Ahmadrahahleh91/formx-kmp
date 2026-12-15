@@ -1,3 +1,8 @@
+## 0.2.1
+
+- Updated installation instructions, module documentation, and catalog links.
+- Published the existing Kotlin Multiplatform API under the new version.
+
 ## 0.2.0 Kotlin Multiplatform release
 
 - Moved `formx-core`, `formx-compose`, `formx-material3`, and `formx-testing` into shared KMP source sets.
